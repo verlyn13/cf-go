@@ -1,0 +1,2465 @@
+[
+  {
+    "id": "8e117fdd57cd531947dbdcfd82f7a1a1",
+    "name": "Email Security Policy Admin",
+    "description": "Write access to Email Security Policies",
+    "permissions": {
+      "ces_policies": {
+        "read": true,
+        "edit": true
+      },
+      "teams": {
+        "read": true,
+        "edit": false
+      },
+      "ces_integration": {
+        "read": true,
+        "edit": false
+      },
+      "ces_phishguard": {
+        "read": true,
+        "edit": false
+      },
+      "ces_settings": {
+        "read": true,
+        "edit": false
+      },
+      "ces_analytics": {
+        "read": true,
+        "edit": false
+      },
+      "zone": {
+        "read": true,
+        "edit": false
+      },
+      "organization": {
+        "read": true,
+        "edit": false
+      }
+    }
+  },
+  {
+    "id": "c5d1310163c3a1d561a641710f4a1adc",
+    "name": "Realtime",
+    "description": "Grants access to Realtime configuration excluding sensitive data",
+    "permissions": {
+      "zone": {
+        "read": true,
+        "edit": false
+      },
+      "organization": {
+        "read": true,
+        "edit": false
+      }
+    }
+  },
+  {
+    "id": "23c0e77be0cb347c05ae9be2f5046c89",
+    "name": "Realtime Admin",
+    "description": "Grants admin access to Realtime configuration",
+    "permissions": {
+      "zone": {
+        "read": true,
+        "edit": false
+      },
+      "organization": {
+        "read": true,
+        "edit": false
+      }
+    }
+  },
+  {
+    "id": "8f58ae6bea632a03804326561220615a",
+    "name": "Application Security Reports Read",
+    "description": "Can read Application Security Reports",
+    "permissions": {
+      "zone": {
+        "read": true,
+        "edit": false
+      },
+      "organization": {
+        "read": true,
+        "edit": false
+      }
+    }
+  },
+  {
+    "id": "e58cefd75d7adae0b761796c28815e5c",
+    "name": "Workers Platform (Read-only)",
+    "description": "Can read all resources in the Workers Platform.",
+    "permissions": {
+      "organization": {
+        "read": true,
+        "edit": false
+      },
+      "worker": {
+        "read": true,
+        "edit": false
+      },
+      "vectorize": {
+        "read": true,
+        "edit": false
+      },
+      "query_cache": {
+        "read": true,
+        "edit": false
+      },
+      "r2_bucket_item": {
+        "read": true,
+        "edit": false
+      },
+      "integration": {
+        "read": true,
+        "edit": false
+      },
+      "analytics": {
+        "read": true,
+        "edit": false
+      },
+      "r2_bucket": {
+        "read": true,
+        "edit": false
+      },
+      "zone_settings": {
+        "read": true,
+        "edit": false
+      },
+      "zone": {
+        "read": true,
+        "edit": false
+      },
+      "legal": {
+        "read": true,
+        "edit": false
+      },
+      "subscription": {
+        "read": true,
+        "edit": false
+      }
+    }
+  },
+  {
+    "id": "a4154d230e664f8b3e6e5c95a8cc812f",
+    "name": "Cloudchamber Admin Read Only",
+    "description": "Can manage Cloudchamber deployments in read only mode",
+    "permissions": {
+      "zone": {
+        "read": true,
+        "edit": false
+      },
+      "organization": {
+        "read": true,
+        "edit": false
+      }
+    }
+  },
+  {
+    "id": "a9f7f84d75bddf998c6cb2e357bdf3cc",
+    "name": "Cloudchamber Admin",
+    "description": "Can manage Cloudchamber deployments",
+    "permissions": {
+      "zone": {
+        "read": true,
+        "edit": false
+      },
+      "organization": {
+        "read": true,
+        "edit": false
+      }
+    }
+  },
+  {
+    "id": "b0825febc8edc7216a8023813f69a987",
+    "name": "Secrets Store Reporter",
+    "description": "Can list all Secrets from the Secrets Store",
+    "permissions": {
+      "zone": {
+        "read": true,
+        "edit": false
+      },
+      "organization": {
+        "read": true,
+        "edit": false
+      }
+    }
+  },
+  {
+    "id": "360eb4ab6f4d6130c39367e030b0f0b9",
+    "name": "Secrets Store Deployer",
+    "description": "Can deploy Secrets from the Secrets Store",
+    "permissions": {
+      "zone": {
+        "read": true,
+        "edit": false
+      },
+      "organization": {
+        "read": true,
+        "edit": false
+      }
+    }
+  },
+  {
+    "id": "1319d079df965f0c7b695e91330b3b89",
+    "name": "Secrets Store Admin",
+    "description": "Can perform all CRUD actions on a Secret from the Secrets Store",
+    "permissions": {
+      "zone": {
+        "read": true,
+        "edit": false
+      },
+      "organization": {
+        "read": true,
+        "edit": false
+      }
+    }
+  },
+  {
+    "id": "94a8a5ccfcb2ade88ad5154d09f27715",
+    "name": "Cloudflare Zero Trust Secure DNS Locations Write",
+    "description": "Can read any DNS Location data in teams but only edit secure DNS Locations",
+    "permissions": {
+      "teams": {
+        "read": true,
+        "edit": true
+      },
+      "zone": {
+        "read": true,
+        "edit": false
+      },
+      "organization": {
+        "read": true,
+        "edit": false
+      }
+    }
+  },
+  {
+    "id": "524d8604ba35958b4a8d9e5fb06d5eeb",
+    "name": "Brand Protection",
+    "description": "Grants access to abuse reports and brand protection",
+    "permissions": {
+      "blocks": {
+        "read": true,
+        "edit": true
+      },
+      "zone": {
+        "read": true,
+        "edit": false
+      },
+      "organization": {
+        "read": true,
+        "edit": false
+      }
+    }
+  },
+  {
+    "id": "fe700b87d989a8a99428e5258301e277",
+    "name": "Cloudforce One Read",
+    "description": "Grants read access to Cloudforce One",
+    "permissions": {
+      "zone": {
+        "read": true,
+        "edit": false
+      },
+      "organization": {
+        "read": true,
+        "edit": false
+      }
+    }
+  },
+  {
+    "id": "2741c27a8ba4829e5e6ce89bfb778c16",
+    "name": "Cloudforce One Admin",
+    "description": "Grants write access to Cloudforce One",
+    "permissions": {
+      "zone": {
+        "read": true,
+        "edit": false
+      },
+      "organization": {
+        "read": true,
+        "edit": false
+      }
+    }
+  },
+  {
+    "id": "dfed41846ee1b4952dbeec65c7195e31",
+    "name": "Email Security Reporting",
+    "description": "Read access to CES Home, PhishGuard, and Submission Transparency",
+    "permissions": {
+      "ces_submissions": {
+        "read": true,
+        "edit": false
+      },
+      "ces_phishguard": {
+        "read": true,
+        "edit": false
+      },
+      "ces_analytics": {
+        "read": true,
+        "edit": false
+      },
+      "zone": {
+        "read": true,
+        "edit": false
+      },
+      "organization": {
+        "read": true,
+        "edit": false
+      }
+    }
+  },
+  {
+    "id": "3390240245b5d4d8be9f8c5789dca2d7",
+    "name": "Email Security Readonly",
+    "description": "Read access to all of CES, cannot see Raw Email, take action on emails, or make Submissions (Requires Cloudflare Zero Trust PII)",
+    "permissions": {
+      "ces_policies": {
+        "read": true,
+        "edit": false
+      },
+      "teams": {
+        "read": true,
+        "edit": false
+      },
+      "ces_submissions": {
+        "read": true,
+        "edit": false
+      },
+      "ces_integration": {
+        "read": true,
+        "edit": false
+      },
+      "ces_phishguard": {
+        "read": true,
+        "edit": false
+      },
+      "ces_settings": {
+        "read": true,
+        "edit": false
+      },
+      "ces_search": {
+        "read": true,
+        "edit": false,
+        "trace": true,
+        "preview": true
+      },
+      "ces_analytics": {
+        "read": true,
+        "edit": false
+      },
+      "access": {
+        "read": true,
+        "edit": false
+      },
+      "zone": {
+        "read": true,
+        "edit": false
+      },
+      "organization": {
+        "read": true,
+        "edit": false
+      }
+    }
+  },
+  {
+    "id": "d9290f651ced29c9524b79aa5ac4fcaf",
+    "name": "Email Security Analyst",
+    "description": "Write access to all of CES, except Settings which is read only (Requires Cloudflare Zero Trust PII)",
+    "permissions": {
+      "ces_policies": {
+        "read": true,
+        "edit": false
+      },
+      "teams": {
+        "read": true,
+        "edit": false
+      },
+      "ces_submissions": {
+        "read": true,
+        "edit": false
+      },
+      "ces_integration": {
+        "read": true,
+        "edit": false
+      },
+      "ces_search": {
+        "read": true,
+        "edit": false,
+        "action": true,
+        "trace": true,
+        "raw": true,
+        "preview": true
+      },
+      "ces_phishguard": {
+        "read": true,
+        "edit": false
+      },
+      "ces_settings": {
+        "read": true,
+        "edit": false
+      },
+      "ces_analytics": {
+        "read": true,
+        "edit": false
+      },
+      "access": {
+        "read": true,
+        "edit": true
+      },
+      "zone": {
+        "read": true,
+        "edit": false
+      },
+      "organization": {
+        "read": true,
+        "edit": false
+      }
+    }
+  },
+  {
+    "id": "70035ec03549c8799c170a2afc25c139",
+    "name": "Email Configuration Admin",
+    "description": "Write access to all of CES, CASB, DLP, Gateway and Tunnels, except Mail Preview, Raw Email, on-demand reports, actions on emails, and Submissions, Submission Transparency. (Requires Cloudflare Zero Trust PII)",
+    "permissions": {
+      "ces_policies": {
+        "read": true,
+        "edit": true
+      },
+      "teams": {
+        "read": true,
+        "edit": true
+      },
+      "ces_integration": {
+        "read": true,
+        "edit": true
+      },
+      "ces_phishguard": {
+        "read": true,
+        "edit": false
+      },
+      "ces_settings": {
+        "read": true,
+        "edit": true
+      },
+      "ces_search": {
+        "read": true,
+        "edit": false,
+        "trace": true
+      },
+      "ces_analytics": {
+        "read": true,
+        "edit": false
+      },
+      "access": {
+        "read": true,
+        "edit": true
+      },
+      "zone": {
+        "read": true,
+        "edit": false
+      },
+      "organization": {
+        "read": true,
+        "edit": false
+      }
+    }
+  },
+  {
+    "id": "43801681f525f111da3f15d07ffafdf1",
+    "name": "Email Integration Admin",
+    "description": "Write access to CES account integration only, CASB, DLP, Gateway and Tunnels",
+    "permissions": {
+      "ces_policies": {
+        "read": true,
+        "edit": true
+      },
+      "teams": {
+        "read": true,
+        "edit": true
+      },
+      "ces_integration": {
+        "read": true,
+        "edit": true
+      },
+      "ces_settings": {
+        "read": true,
+        "edit": true
+      },
+      "zone": {
+        "read": true,
+        "edit": false
+      },
+      "organization": {
+        "read": true,
+        "edit": false
+      }
+    }
+  },
+  {
+    "id": "2d805933d825eb7ee214b294ae7d2e43",
+    "name": "Vectorize Readonly",
+    "description": "Can read Vectorize database configurations.",
+    "permissions": {
+      "vectorize": {
+        "read": true,
+        "edit": false
+      },
+      "zone": {
+        "read": true,
+        "edit": false
+      },
+      "organization": {
+        "read": true,
+        "edit": false
+      }
+    }
+  },
+  {
+    "id": "89c48528394f516ff4ce47c39036cf12",
+    "name": "Vectorize Admin",
+    "description": "Can edit Vectorize database configurations.",
+    "permissions": {
+      "vectorize": {
+        "read": true,
+        "edit": true
+      },
+      "zone": {
+        "read": true,
+        "edit": false
+      },
+      "organization": {
+        "read": true,
+        "edit": false
+      }
+    }
+  },
+  {
+    "id": "17f13fba9173af84903c2be2b56240e5",
+    "name": "Bot Management (Account-Wide)",
+    "description": "Can edit Bot Management Configuration for all domains on an account",
+    "permissions": {
+      "waf": {
+        "read": true,
+        "edit": true
+      },
+      "zone": {
+        "read": true,
+        "edit": false
+      },
+      "organization": {
+        "read": true,
+        "edit": false
+      }
+    }
+  },
+  {
+    "id": "75312cadbc1dce48bfcd654da1a2ce03",
+    "name": "Hyperdrive Readonly",
+    "description": "Can read Hyperdrive database configurations.",
+    "permissions": {
+      "query_cache": {
+        "read": true,
+        "edit": false
+      },
+      "zone": {
+        "read": true,
+        "edit": false
+      },
+      "organization": {
+        "read": true,
+        "edit": false
+      }
+    }
+  },
+  {
+    "id": "fc86e6664bfb8ff279cd5a92f7424b50",
+    "name": "Hyperdrive Admin",
+    "description": "Can edit Hyperdrive database configurations.",
+    "permissions": {
+      "query_cache": {
+        "read": true,
+        "edit": true
+      },
+      "zone": {
+        "read": true,
+        "edit": false
+      },
+      "organization": {
+        "read": true,
+        "edit": false
+      }
+    }
+  },
+  {
+    "id": "2964cc9c4ebefdc6bf2bdbc4e106b906",
+    "name": "Turnstile Read",
+    "description": "Grants read access to Turnstile",
+    "permissions": {
+      "zone": {
+        "read": true,
+        "edit": false
+      },
+      "organization": {
+        "read": true,
+        "edit": false
+      }
+    }
+  },
+  {
+    "id": "d4c68d56bf2ef665eb82994199a393fd",
+    "name": "Turnstile",
+    "description": "Grants full access to Turnstile",
+    "permissions": {
+      "zone": {
+        "read": true,
+        "edit": false
+      },
+      "organization": {
+        "read": true,
+        "edit": false
+      }
+    }
+  },
+  {
+    "id": "35956457e745b2af7331713a1ddf4fdb",
+    "name": "API Gateway Read",
+    "description": "Grants read access to API Gateway (including API Shield) for all domains in an account",
+    "permissions": {
+      "api_gateway": {
+        "read": true,
+        "edit": false
+      },
+      "waf": {
+        "read": true,
+        "edit": false
+      },
+      "zone_settings": {
+        "read": true,
+        "edit": false
+      },
+      "subscription": {
+        "read": true,
+        "edit": false
+      },
+      "zone": {
+        "read": true,
+        "edit": false
+      },
+      "organization": {
+        "read": true,
+        "edit": false
+      }
+    }
+  },
+  {
+    "id": "67ff895d0db461b61dd911232fcbc790",
+    "name": "API Gateway",
+    "description": "Grants full access to API Gateway (including API Shield) for all domains in an account",
+    "permissions": {
+      "api_gateway": {
+        "read": true,
+        "edit": true
+      },
+      "waf": {
+        "read": true,
+        "edit": false
+      },
+      "zone_settings": {
+        "read": true,
+        "edit": false
+      },
+      "subscription": {
+        "read": true,
+        "edit": false
+      },
+      "zone": {
+        "read": true,
+        "edit": false
+      },
+      "organization": {
+        "read": true,
+        "edit": false
+      }
+    }
+  },
+  {
+    "id": "084b982fe42511d15feb1411e4c9ce9e",
+    "name": "Cloudflare R2 Read",
+    "description": "Can read R2 buckets, objects, warehouses and associated configurations.",
+    "permissions": {
+      "r2_bucket_warehouse": {
+        "read": true,
+        "edit": false
+      },
+      "r2_bucket_item": {
+        "read": true,
+        "edit": false
+      },
+      "analytics": {
+        "read": true,
+        "edit": false
+      },
+      "worker": {
+        "read": true,
+        "edit": false
+      },
+      "r2_bucket": {
+        "read": true,
+        "edit": false
+      },
+      "zone": {
+        "read": true,
+        "edit": false
+      },
+      "organization": {
+        "read": true,
+        "edit": false
+      }
+    }
+  },
+  {
+    "id": "6f83464b634142ce4ac573616256096e",
+    "name": "Cloudflare R2 Admin",
+    "description": "Can edit R2 buckets, objects, warehouses, and associated configurations.",
+    "permissions": {
+      "r2_bucket_warehouse": {
+        "read": true,
+        "edit": true
+      },
+      "r2_bucket_item": {
+        "read": true,
+        "edit": true
+      },
+      "analytics": {
+        "read": true,
+        "edit": false
+      },
+      "worker": {
+        "read": true,
+        "edit": true
+      },
+      "r2_bucket": {
+        "read": true,
+        "edit": true
+      },
+      "dns_records": {
+        "read": true,
+        "edit": false
+      },
+      "zone": {
+        "read": true,
+        "edit": false
+      },
+      "organization": {
+        "read": true,
+        "edit": false
+      }
+    }
+  },
+  {
+    "id": "1b20b8701ab8a22f0229ff1c831a9e27",
+    "name": "Page Shield Read",
+    "description": "Grants read access to Page Shield across the whole account",
+    "permissions": {
+      "zone_settings": {
+        "read": true,
+        "edit": false
+      },
+      "page_shield": {
+        "read": true,
+        "edit": false
+      },
+      "zone": {
+        "read": true,
+        "edit": false
+      },
+      "organization": {
+        "read": true,
+        "edit": false
+      }
+    }
+  },
+  {
+    "id": "344b7dd765da5a9de6230f7540cabb20",
+    "name": "Page Shield",
+    "description": "Grants write access to Page Shield for all domains in account",
+    "permissions": {
+      "zone_settings": {
+        "read": true,
+        "edit": true
+      },
+      "page_shield": {
+        "read": true,
+        "edit": true
+      },
+      "zone": {
+        "read": true,
+        "edit": false
+      },
+      "organization": {
+        "read": true,
+        "edit": false
+      }
+    }
+  },
+  {
+    "id": "9f436dc7d8294a34345b6a8dc83fdf71",
+    "name": "Cloudflare DEX",
+    "description": "Can edit Cloudflare DEX",
+    "permissions": {
+      "dex": {
+        "read": true,
+        "edit": true
+      },
+      "analytics": {
+        "read": true,
+        "edit": false
+      },
+      "zone": {
+        "read": true,
+        "edit": false
+      },
+      "organization": {
+        "read": true,
+        "edit": false
+      }
+    }
+  },
+  {
+    "id": "ccf93de592091ce5e210c816337a37d4",
+    "name": "Zone Versioning Read (Account-Wide)",
+    "description": "Can view Zone Versioning for all domains in account",
+    "permissions": {
+      "zone_versioning": {
+        "read": true,
+        "edit": false
+      },
+      "waf": {
+        "read": true,
+        "edit": false
+      },
+      "zone": {
+        "read": true,
+        "edit": false
+      },
+      "organization": {
+        "read": true,
+        "edit": false
+      }
+    }
+  },
+  {
+    "id": "973118f5c129494d4b7df026e598dce6",
+    "name": "Zone Versioning (Account-Wide)",
+    "description": "Can view and edit Zone Versioning for all domains in account",
+    "permissions": {
+      "zone_versioning": {
+        "read": true,
+        "edit": true
+      },
+      "waf": {
+        "read": true,
+        "edit": true
+      },
+      "zone": {
+        "read": true,
+        "edit": false
+      },
+      "organization": {
+        "read": true,
+        "edit": false
+      }
+    }
+  },
+  {
+    "id": "5c35d2bf3a545e6b7560b826c0d23c39",
+    "name": "Minimal Account Access",
+    "description": "Can view account, and nothing else",
+    "permissions": {
+      "zone": {
+        "read": true,
+        "edit": false
+      },
+      "organization": {
+        "read": true,
+        "edit": false
+      }
+    }
+  },
+  {
+    "id": "4b48b09177b06a45f6224af13e7afaf3",
+    "name": "Zaraz Edit",
+    "description": "Can edit Zaraz configuration.",
+    "permissions": {
+      "zaraz": {
+        "read": true,
+        "edit": true
+      }
+    }
+  },
+  {
+    "id": "87ce9ccd4a479a91edbf90747fd08c53",
+    "name": "Waiting Room Admin",
+    "description": "Can edit waiting rooms configuration.",
+    "permissions": {
+      "waitingroom": {
+        "read": true,
+        "edit": true
+      },
+      "waf": {
+        "read": true,
+        "edit": false
+      },
+      "zone_settings": {
+        "read": true,
+        "edit": false
+      },
+      "ssl": {
+        "read": true,
+        "edit": false
+      },
+      "subscription": {
+        "read": true,
+        "edit": false
+      },
+      "zone": {
+        "read": true,
+        "edit": false
+      },
+      "organization": {
+        "read": true,
+        "edit": false
+      }
+    }
+  },
+  {
+    "id": "629ae7e9cd43b305474cdecb23427234",
+    "name": "Waiting Room Read",
+    "description": "Can read waiting rooms configuration.",
+    "permissions": {
+      "waitingroom": {
+        "read": true,
+        "edit": false
+      },
+      "zone_settings": {
+        "read": true,
+        "edit": false
+      },
+      "subscription": {
+        "read": true,
+        "edit": false
+      },
+      "zone": {
+        "read": true,
+        "edit": false
+      },
+      "organization": {
+        "read": true,
+        "edit": false
+      }
+    }
+  },
+  {
+    "id": "37a46bc5222ebb5577b2efc7fc467fb4",
+    "name": "Magic Network Monitoring Admin",
+    "description": "Can view, edit, create, and delete MNM configuration",
+    "permissions": {
+      "fbm": {
+        "read": true,
+        "edit": true
+      },
+      "fbm_acc": {
+        "read": false,
+        "edit": true
+      },
+      "zone": {
+        "read": true,
+        "edit": false
+      },
+      "organization": {
+        "read": true,
+        "edit": false
+      }
+    }
+  },
+  {
+    "id": "6d7861f7d7d85b03272fd2b964190391",
+    "name": "Magic Network Monitoring",
+    "description": "Can view and edit MNM configuration",
+    "permissions": {
+      "fbm": {
+        "read": true,
+        "edit": true
+      },
+      "zone": {
+        "read": true,
+        "edit": false
+      },
+      "organization": {
+        "read": true,
+        "edit": false
+      }
+    }
+  },
+  {
+    "id": "5c2cdbd23a00e169752f335bffc5988a",
+    "name": "Magic Network Monitoring Read-Only",
+    "description": "Can view MNM configuration",
+    "permissions": {
+      "fbm": {
+        "read": true,
+        "edit": false
+      },
+      "zone": {
+        "read": true,
+        "edit": false
+      },
+      "organization": {
+        "read": true,
+        "edit": false
+      }
+    }
+  },
+  {
+    "id": "e8307f861fd552343e8a582620da412e",
+    "name": "Network Services (Magic)",
+    "description": "Grants write access to conduit-api tunnels and routes",
+    "permissions": {
+      "magic": {
+        "read": true,
+        "edit": true
+      },
+      "waf": {
+        "read": true,
+        "edit": true
+      },
+      "zone": {
+        "read": true,
+        "edit": false
+      },
+      "organization": {
+        "read": true,
+        "edit": false
+      }
+    }
+  },
+  {
+    "id": "6fd8c99c8a080a3a8f2b292c1515fb25",
+    "name": "Network Services (Magic, Read-Only)",
+    "description": "Grants read access to conduit-api tunnels and routes",
+    "permissions": {
+      "magic": {
+        "read": true,
+        "edit": false
+      },
+      "waf": {
+        "read": true,
+        "edit": false
+      },
+      "zone": {
+        "read": true,
+        "edit": false
+      },
+      "organization": {
+        "read": true,
+        "edit": false
+      }
+    }
+  },
+  {
+    "id": "08abaa5235c2196d5f3daf457190161b",
+    "name": "HTTP Applications",
+    "description": "Grants full access to HTTP Applications",
+    "permissions": {
+      "http_applications": {
+        "read": true,
+        "edit": true
+      },
+      "waf": {
+        "read": true,
+        "edit": true
+      },
+      "zone": {
+        "read": true,
+        "edit": false
+      },
+      "organization": {
+        "read": true,
+        "edit": false
+      }
+    }
+  },
+  {
+    "id": "ecd163368eb6c45b880362b0c098f5e1",
+    "name": "HTTP Applications Read",
+    "description": "Grants read-only access to HTTP Applications",
+    "permissions": {
+      "http_applications": {
+        "read": true,
+        "edit": false
+      },
+      "waf": {
+        "read": true,
+        "edit": false
+      },
+      "zone": {
+        "read": true,
+        "edit": false
+      },
+      "organization": {
+        "read": true,
+        "edit": false
+      }
+    }
+  },
+  {
+    "id": "051312130d7384b97d7c4fa122eb7519",
+    "name": "Trust And Safety",
+    "description": "Grants access to view and request reviews for blocks on Dashboard",
+    "permissions": {
+      "blocks": {
+        "read": true,
+        "edit": true
+      },
+      "zone": {
+        "read": true,
+        "edit": false
+      },
+      "organization": {
+        "read": true,
+        "edit": false
+      }
+    }
+  },
+  {
+    "id": "fc67f46f32917cf9f0bdc082198cd747",
+    "name": "Zaraz Admin",
+    "description": "Can edit and publish Zaraz configuration.",
+    "permissions": {
+      "zaraz": {
+        "read": true,
+        "edit": true,
+        "publish": true
+      },
+      "zone": {
+        "read": true,
+        "edit": false
+      },
+      "organization": {
+        "read": true,
+        "edit": false
+      }
+    }
+  },
+  {
+    "id": "69abc03715c77ae49be5e407f03d0650",
+    "name": "Zaraz Read",
+    "description": "Can read Zaraz configuration.",
+    "permissions": {
+      "zaraz": {
+        "read": true,
+        "edit": false
+      },
+      "zone": {
+        "read": true,
+        "edit": false
+      },
+      "organization": {
+        "read": true,
+        "edit": false
+      }
+    }
+  },
+  {
+    "id": "94bedef1a0bdd311891188867727e42d",
+    "name": "Cloudflare Images",
+    "description": "Can edit Cloudflare Images assets",
+    "permissions": {
+      "zone_settings": {
+        "read": true,
+        "edit": false
+      },
+      "image": {
+        "read": true,
+        "edit": true
+      },
+      "zone": {
+        "read": true,
+        "edit": false
+      },
+      "subscription": {
+        "read": true,
+        "edit": false
+      },
+      "organization": {
+        "read": true,
+        "edit": false
+      }
+    }
+  },
+  {
+    "id": "10e95af809390ce236cbdcf03935e215",
+    "name": "Cloudflare Gateway",
+    "description": "Can edit Cloudflare Gateway and read Access.",
+    "permissions": {
+      "teams": {
+        "read": true,
+        "edit": true,
+        "report": true
+      },
+      "access": {
+        "read": true,
+        "edit": false
+      },
+      "ssl": {
+        "read": true,
+        "edit": false
+      },
+      "zone": {
+        "read": true,
+        "edit": false
+      },
+      "organization": {
+        "read": true,
+        "edit": false
+      },
+      "subscription": {
+        "read": true,
+        "edit": false
+      }
+    }
+  },
+  {
+    "id": "b525e80fc64a4323a9ea666467d1865c",
+    "name": "Cloudflare Zero Trust Reporting",
+    "description": "Can access Cloudflare for Zero Trust reporting data.",
+    "permissions": {
+      "dex": {
+        "read": true,
+        "edit": false
+      },
+      "analytics": {
+        "read": true,
+        "edit": false
+      },
+      "access": {
+        "read": true,
+        "edit": false
+      },
+      "teams": {
+        "read": false,
+        "edit": false,
+        "report": true
+      },
+      "zone": {
+        "read": true,
+        "edit": false
+      },
+      "organization": {
+        "read": true,
+        "edit": false
+      },
+      "subscription": {
+        "read": true,
+        "edit": false
+      }
+    }
+  },
+  {
+    "id": "156a872fa6df06e0e9b85d32afce6990",
+    "name": "Cloudflare Zero Trust Read Only",
+    "description": "Can access Cloudflare for Zero Trust read only mode.",
+    "permissions": {
+      "teams": {
+        "read": true,
+        "edit": false,
+        "report": true
+      },
+      "cds": {
+        "read": true,
+        "edit": false
+      },
+      "dex": {
+        "read": true,
+        "edit": false
+      },
+      "analytics": {
+        "read": true,
+        "edit": false
+      },
+      "access": {
+        "read": true,
+        "edit": false
+      },
+      "ssl": {
+        "read": true,
+        "edit": false
+      },
+      "zone": {
+        "read": true,
+        "edit": false
+      },
+      "organization": {
+        "read": true,
+        "edit": false
+      },
+      "subscription": {
+        "read": true,
+        "edit": false
+      }
+    }
+  },
+  {
+    "id": "ef13f042efdd58f592148c035f291bfa",
+    "name": "Cloudflare Zero Trust",
+    "description": "Can edit Cloudflare Zero Trust.",
+    "permissions": {
+      "teams": {
+        "read": true,
+        "edit": true,
+        "report": true
+      },
+      "ces_policies": {
+        "read": true,
+        "edit": true
+      },
+      "cds": {
+        "read": true,
+        "edit": true
+      },
+      "ces_submissions": {
+        "read": true,
+        "edit": false
+      },
+      "ces_integration": {
+        "read": true,
+        "edit": true
+      },
+      "ces_search": {
+        "read": true,
+        "edit": false,
+        "action": true,
+        "preview": true,
+        "raw": true,
+        "trace": true
+      },
+      "ces_phishguard": {
+        "read": true,
+        "edit": false
+      },
+      "ces_settings": {
+        "read": true,
+        "edit": true
+      },
+      "ces_analytics": {
+        "read": true,
+        "edit": false
+      },
+      "dex": {
+        "read": true,
+        "edit": true
+      },
+      "analytics": {
+        "read": true,
+        "edit": false
+      },
+      "access": {
+        "read": true,
+        "edit": true
+      },
+      "ssl": {
+        "read": true,
+        "edit": true
+      },
+      "zone": {
+        "read": true,
+        "edit": false
+      },
+      "organization": {
+        "read": true,
+        "edit": false
+      },
+      "subscription": {
+        "read": true,
+        "edit": false
+      }
+    }
+  },
+  {
+    "id": "f43d556e0699e47c9188ea1973a48e24",
+    "name": "Cloudflare Zero Trust PII",
+    "description": "Can access Cloudflare Zero Trust PII.",
+    "permissions": {
+      "teams": {
+        "read": false,
+        "edit": false,
+        "pii": true
+      },
+      "zone": {
+        "read": true,
+        "edit": false
+      },
+      "organization": {
+        "read": true,
+        "edit": false
+      }
+    }
+  },
+  {
+    "id": "33666b9c79b9a5273fc7344ff42f953d",
+    "name": "Super Administrator - All Privileges",
+    "description": "Can edit any Cloudflare setting, make purchases, update billing, and manage memberships. Super Administrators can revoke the access of other Super Administrators.",
+    "permissions": {
+      "teams": {
+        "read": true,
+        "edit": true,
+        "pii": true,
+        "report": true
+      },
+      "lb": {
+        "read": true,
+        "edit": true
+      },
+      "worker": {
+        "read": true,
+        "edit": true
+      },
+      "ces_policies": {
+        "read": true,
+        "edit": true
+      },
+      "blocks": {
+        "read": true,
+        "edit": true
+      },
+      "organization": {
+        "read": true,
+        "edit": true
+      },
+      "magic": {
+        "read": true,
+        "edit": true
+      },
+      "r2_bucket_warehouse": {
+        "read": true,
+        "edit": true
+      },
+      "resilience": {
+        "read": true,
+        "edit": true
+      },
+      "waitingroom": {
+        "read": true,
+        "edit": true
+      },
+      "fbm": {
+        "read": true,
+        "edit": true
+      },
+      "logs": {
+        "read": true,
+        "edit": true
+      },
+      "billing": {
+        "read": true,
+        "edit": true
+      },
+      "zone_settings": {
+        "read": true,
+        "edit": true
+      },
+      "cds_compute_account": {
+        "read": true,
+        "edit": true
+      },
+      "cds": {
+        "read": true,
+        "edit": true
+      },
+      "ces_submissions": {
+        "read": true,
+        "edit": false
+      },
+      "waf": {
+        "read": true,
+        "edit": true
+      },
+      "subscription": {
+        "read": true,
+        "edit": true
+      },
+      "dns_records": {
+        "read": true,
+        "edit": true
+      },
+      "ces_integration": {
+        "read": true,
+        "edit": true
+      },
+      "ces_search": {
+        "read": true,
+        "edit": false,
+        "action": true,
+        "preview": true,
+        "raw": true,
+        "trace": true
+      },
+      "ces_phishguard": {
+        "read": true,
+        "edit": false
+      },
+      "ces_settings": {
+        "read": true,
+        "edit": true
+      },
+      "ces_analytics": {
+        "read": true,
+        "edit": false
+      },
+      "vectorize": {
+        "read": true,
+        "edit": true
+      },
+      "query_cache": {
+        "read": true,
+        "edit": true
+      },
+      "integration": {
+        "read": true,
+        "edit": true,
+        "install": true
+      },
+      "access": {
+        "read": true,
+        "edit": true
+      },
+      "r2_bucket_item": {
+        "read": true,
+        "edit": true
+      },
+      "dex": {
+        "read": true,
+        "edit": true
+      },
+      "analytics": {
+        "read": true,
+        "edit": false
+      },
+      "zone_versioning": {
+        "read": true,
+        "edit": true
+      },
+      "ssl": {
+        "read": true,
+        "edit": true
+      },
+      "zaraz": {
+        "read": true,
+        "edit": true,
+        "publish": true
+      },
+      "fbm_acc": {
+        "read": false,
+        "edit": true
+      },
+      "http_applications": {
+        "read": true,
+        "edit": true
+      },
+      "api_gateway": {
+        "read": true,
+        "edit": true
+      },
+      "d1": {
+        "read": false,
+        "edit": true
+      },
+      "stream": {
+        "read": true,
+        "edit": true
+      },
+      "healthchecks": {
+        "read": true,
+        "edit": true
+      },
+      "web3": {
+        "read": true,
+        "edit": true
+      },
+      "r2_bucket": {
+        "read": true,
+        "edit": true
+      },
+      "image": {
+        "read": true,
+        "edit": true
+      },
+      "dash_sso": {
+        "read": true,
+        "edit": true
+      },
+      "page_shield": {
+        "read": true,
+        "edit": true
+      },
+      "zone": {
+        "read": true,
+        "edit": true
+      },
+      "app": {
+        "read": false,
+        "edit": true
+      },
+      "cache_purge": {
+        "read": false,
+        "edit": true
+      },
+      "auditlogs": {
+        "read": true,
+        "edit": false
+      },
+      "member": {
+        "read": true,
+        "edit": true
+      },
+      "legal": {
+        "read": true,
+        "edit": true
+      }
+    }
+  },
+  {
+    "id": "75f36071fa06ebfac6da0c3f8ddbc4df",
+    "name": "SSL/TLS, Caching, Performance, Page Rules, and Customization",
+    "description": "Can edit most Cloudflare settings except for DNS and Firewall.",
+    "permissions": {
+      "waf": {
+        "read": true,
+        "edit": true
+      },
+      "ssl": {
+        "read": true,
+        "edit": true
+      },
+      "zone": {
+        "read": true,
+        "edit": true
+      },
+      "zone_settings": {
+        "read": true,
+        "edit": true
+      },
+      "subscription": {
+        "read": true,
+        "edit": false
+      },
+      "cache_purge": {
+        "read": false,
+        "edit": true
+      },
+      "organization": {
+        "read": true,
+        "edit": false
+      },
+      "legal": {
+        "read": true,
+        "edit": false
+      }
+    }
+  },
+  {
+    "id": "340113a819900e1b4beebccc2ddb32e7",
+    "name": "Log Share Reader",
+    "description": "Can read Enterprise Log Share.",
+    "permissions": {
+      "logs": {
+        "read": true,
+        "edit": false
+      },
+      "waf": {
+        "read": true,
+        "edit": false
+      },
+      "subscription": {
+        "read": true,
+        "edit": false
+      },
+      "zone": {
+        "read": true,
+        "edit": false
+      },
+      "organization": {
+        "read": true,
+        "edit": false
+      }
+    }
+  },
+  {
+    "id": "3a170f9cfd62f321d6d835dc44bfe6dc",
+    "name": "Log Share",
+    "description": "Can edit Log Share configuration.",
+    "permissions": {
+      "logs": {
+        "read": true,
+        "edit": true
+      },
+      "waf": {
+        "read": true,
+        "edit": true
+      },
+      "zone_settings": {
+        "read": true,
+        "edit": false
+      },
+      "subscription": {
+        "read": true,
+        "edit": false
+      },
+      "zone": {
+        "read": true,
+        "edit": false
+      },
+      "organization": {
+        "read": true,
+        "edit": false
+      },
+      "legal": {
+        "read": true,
+        "edit": false
+      }
+    }
+  },
+  {
+    "id": "c61d4237ab1c08a3d11feb6bd5e91c5a",
+    "name": "Load Balancer",
+    "description": "Can edit Load Balancers, Pools, Origins, and Health Checks.",
+    "permissions": {
+      "lb": {
+        "read": true,
+        "edit": true
+      },
+      "healthchecks": {
+        "read": true,
+        "edit": true
+      },
+      "zone_settings": {
+        "read": true,
+        "edit": false
+      },
+      "subscription": {
+        "read": true,
+        "edit": false
+      },
+      "zone": {
+        "read": true,
+        "edit": false
+      },
+      "organization": {
+        "read": true,
+        "edit": false
+      },
+      "legal": {
+        "read": true,
+        "edit": false
+      }
+    }
+  },
+  {
+    "id": "1963e6e3aca5ac9a7a91609a0040ab02",
+    "name": "Firewall",
+    "description": "Can edit WAF, IP Firewall, and Zone Lockdown settings.",
+    "permissions": {
+      "waf": {
+        "read": true,
+        "edit": true
+      },
+      "zone_settings": {
+        "read": true,
+        "edit": true
+      },
+      "subscription": {
+        "read": true,
+        "edit": false
+      },
+      "zone": {
+        "read": true,
+        "edit": false
+      },
+      "organization": {
+        "read": true,
+        "edit": false
+      },
+      "legal": {
+        "read": true,
+        "edit": false
+      }
+    }
+  },
+  {
+    "id": "069fe803647ed3609e93d041d5df6050",
+    "name": "DNS",
+    "description": "Can edit DNS records.",
+    "permissions": {
+      "dns_records": {
+        "read": true,
+        "edit": true
+      },
+      "organization": {
+        "read": true,
+        "edit": false
+      },
+      "zone_settings": {
+        "read": true,
+        "edit": false
+      },
+      "subscription": {
+        "read": true,
+        "edit": false
+      },
+      "zone": {
+        "read": true,
+        "edit": false
+      },
+      "legal": {
+        "read": true,
+        "edit": false
+      }
+    }
+  },
+  {
+    "id": "57280df9f1a5806e04f065b07bbdd17a",
+    "name": "Workers Platform Admin",
+    "description": "Can create, read, update and delete all resources in the Workers Platform.",
+    "permissions": {
+      "worker": {
+        "read": true,
+        "edit": true
+      },
+      "organization": {
+        "read": true,
+        "edit": true
+      },
+      "vectorize": {
+        "read": true,
+        "edit": true
+      },
+      "query_cache": {
+        "read": true,
+        "edit": true
+      },
+      "r2_bucket_item": {
+        "read": true,
+        "edit": true
+      },
+      "integration": {
+        "read": true,
+        "edit": false,
+        "install": true
+      },
+      "analytics": {
+        "read": true,
+        "edit": false
+      },
+      "d1": {
+        "read": false,
+        "edit": true
+      },
+      "r2_bucket": {
+        "read": true,
+        "edit": true
+      },
+      "zone_settings": {
+        "read": true,
+        "edit": false
+      },
+      "zone": {
+        "read": true,
+        "edit": false
+      },
+      "legal": {
+        "read": true,
+        "edit": false
+      },
+      "subscription": {
+        "read": true,
+        "edit": false
+      }
+    }
+  },
+  {
+    "id": "8b081b06f8ffef0522957fc6929cdcca",
+    "name": "Cloudflare Stream",
+    "description": "Can edit Cloudflare Stream media.",
+    "permissions": {
+      "stream": {
+        "read": true,
+        "edit": true
+      },
+      "zone": {
+        "read": true,
+        "edit": false
+      },
+      "organization": {
+        "read": true,
+        "edit": false
+      }
+    }
+  },
+  {
+    "id": "951e083054cc4f172986fc9be0aa17af",
+    "name": "Cloudflare Access",
+    "description": "Can edit Cloudflare Access.",
+    "permissions": {
+      "teams": {
+        "read": true,
+        "edit": false,
+        "report": true
+      },
+      "access": {
+        "read": true,
+        "edit": true
+      },
+      "ssl": {
+        "read": true,
+        "edit": true
+      },
+      "zone": {
+        "read": true,
+        "edit": false
+      },
+      "organization": {
+        "read": true,
+        "edit": false
+      },
+      "legal": {
+        "read": true,
+        "edit": false
+      },
+      "subscription": {
+        "read": true,
+        "edit": false
+      }
+    }
+  },
+  {
+    "id": "d1c17a97abf0aa371338074955877ba0",
+    "name": "Cache Purge",
+    "description": "Can purge the edge cache.",
+    "permissions": {
+      "zone_settings": {
+        "read": true,
+        "edit": false
+      },
+      "cache_purge": {
+        "read": false,
+        "edit": true
+      },
+      "zone": {
+        "read": true,
+        "edit": false
+      },
+      "organization": {
+        "read": true,
+        "edit": false
+      }
+    }
+  },
+  {
+    "id": "298ce8e7a2ba08b9d18ce0a32bb458ee",
+    "name": "Billing",
+    "description": "Can edit the account’s billing profile and subscriptions.",
+    "permissions": {
+      "subscription": {
+        "read": true,
+        "edit": true
+      },
+      "billing": {
+        "read": true,
+        "edit": true
+      },
+      "zone": {
+        "read": true,
+        "edit": false
+      },
+      "organization": {
+        "read": true,
+        "edit": false
+      },
+      "legal": {
+        "read": true,
+        "edit": false
+      }
+    }
+  },
+  {
+    "id": "9dfa4d1b73034f70ad896bf1c26d78f3",
+    "name": "Audit Logs Viewer",
+    "description": "Can view Audit Logs",
+    "permissions": {
+      "access": {
+        "read": true,
+        "edit": false
+      },
+      "zone": {
+        "read": true,
+        "edit": false
+      },
+      "auditlogs": {
+        "read": true,
+        "edit": false
+      },
+      "organization": {
+        "read": true,
+        "edit": false
+      }
+    }
+  },
+  {
+    "id": "6ddc5f80969d01105b5a0931e0079365",
+    "name": "Analytics",
+    "description": "Can read Analytics.",
+    "permissions": {
+      "analytics": {
+        "read": true,
+        "edit": false
+      },
+      "zone_settings": {
+        "read": true,
+        "edit": false
+      },
+      "subscription": {
+        "read": true,
+        "edit": false
+      },
+      "zone": {
+        "read": true,
+        "edit": false
+      },
+      "organization": {
+        "read": true,
+        "edit": false
+      },
+      "legal": {
+        "read": true,
+        "edit": false
+      }
+    }
+  },
+  {
+    "id": "f2b20eaa1a5d4af42b53ac16238c99c7",
+    "name": "Administrator Read Only",
+    "description": "Can access the full account in read only mode",
+    "permissions": {
+      "teams": {
+        "read": true,
+        "edit": false,
+        "report": true
+      },
+      "lb": {
+        "read": true,
+        "edit": false
+      },
+      "worker": {
+        "read": true,
+        "edit": false
+      },
+      "ces_policies": {
+        "read": true,
+        "edit": false
+      },
+      "blocks": {
+        "read": true,
+        "edit": false
+      },
+      "organization": {
+        "read": true,
+        "edit": false
+      },
+      "magic": {
+        "read": true,
+        "edit": false
+      },
+      "r2_bucket_warehouse": {
+        "read": true,
+        "edit": false
+      },
+      "resilience": {
+        "read": true,
+        "edit": false
+      },
+      "waitingroom": {
+        "read": true,
+        "edit": false
+      },
+      "billing": {
+        "read": true,
+        "edit": false
+      },
+      "zone_settings": {
+        "read": true,
+        "edit": false
+      },
+      "cds_compute_account": {
+        "read": true,
+        "edit": false
+      },
+      "cds": {
+        "read": true,
+        "edit": false
+      },
+      "ces_submissions": {
+        "read": true,
+        "edit": false
+      },
+      "waf": {
+        "read": true,
+        "edit": false
+      },
+      "subscription": {
+        "read": true,
+        "edit": false
+      },
+      "dns_records": {
+        "read": true,
+        "edit": false
+      },
+      "ces_integration": {
+        "read": true,
+        "edit": false
+      },
+      "ces_phishguard": {
+        "read": true,
+        "edit": false
+      },
+      "ces_settings": {
+        "read": true,
+        "edit": false
+      },
+      "ces_search": {
+        "read": true,
+        "edit": false,
+        "trace": true,
+        "raw": true,
+        "preview": true
+      },
+      "ces_analytics": {
+        "read": true,
+        "edit": false
+      },
+      "vectorize": {
+        "read": true,
+        "edit": false
+      },
+      "query_cache": {
+        "read": true,
+        "edit": false
+      },
+      "access": {
+        "read": true,
+        "edit": false
+      },
+      "r2_bucket_item": {
+        "read": true,
+        "edit": false
+      },
+      "integration": {
+        "read": true,
+        "edit": false
+      },
+      "dex": {
+        "read": true,
+        "edit": false
+      },
+      "analytics": {
+        "read": true,
+        "edit": false
+      },
+      "zone_versioning": {
+        "read": true,
+        "edit": false
+      },
+      "ssl": {
+        "read": true,
+        "edit": false
+      },
+      "fbm": {
+        "read": true,
+        "edit": false
+      },
+      "logs": {
+        "read": true,
+        "edit": false
+      },
+      "http_applications": {
+        "read": true,
+        "edit": false
+      },
+      "api_gateway": {
+        "read": true,
+        "edit": false
+      },
+      "zaraz": {
+        "read": true,
+        "edit": false
+      },
+      "stream": {
+        "read": true,
+        "edit": false
+      },
+      "page_shield": {
+        "read": true,
+        "edit": false
+      },
+      "healthchecks": {
+        "read": true,
+        "edit": false
+      },
+      "web3": {
+        "read": true,
+        "edit": false
+      },
+      "r2_bucket": {
+        "read": true,
+        "edit": false
+      },
+      "image": {
+        "read": true,
+        "edit": false
+      },
+      "zone": {
+        "read": true,
+        "edit": false
+      },
+      "auditlogs": {
+        "read": true,
+        "edit": false
+      },
+      "member": {
+        "read": true,
+        "edit": false
+      },
+      "legal": {
+        "read": true,
+        "edit": false
+      }
+    }
+  },
+  {
+    "id": "05784afa30c1afe1440e79d9351c7430",
+    "name": "Administrator",
+    "description": "Can access the full account, except for membership management and billing.",
+    "permissions": {
+      "teams": {
+        "read": true,
+        "edit": true,
+        "report": true
+      },
+      "lb": {
+        "read": true,
+        "edit": true
+      },
+      "worker": {
+        "read": true,
+        "edit": true
+      },
+      "ces_policies": {
+        "read": true,
+        "edit": true
+      },
+      "blocks": {
+        "read": true,
+        "edit": true
+      },
+      "organization": {
+        "read": true,
+        "edit": true
+      },
+      "magic": {
+        "read": true,
+        "edit": true
+      },
+      "r2_bucket_warehouse": {
+        "read": true,
+        "edit": true
+      },
+      "resilience": {
+        "read": true,
+        "edit": false
+      },
+      "waitingroom": {
+        "read": true,
+        "edit": true
+      },
+      "fbm": {
+        "read": true,
+        "edit": true
+      },
+      "logs": {
+        "read": true,
+        "edit": true
+      },
+      "billing": {
+        "read": true,
+        "edit": false
+      },
+      "zone_settings": {
+        "read": true,
+        "edit": true
+      },
+      "cds_compute_account": {
+        "read": true,
+        "edit": true
+      },
+      "cds": {
+        "read": true,
+        "edit": true
+      },
+      "ces_submissions": {
+        "read": true,
+        "edit": false
+      },
+      "waf": {
+        "read": true,
+        "edit": true
+      },
+      "subscription": {
+        "read": true,
+        "edit": true
+      },
+      "dns_records": {
+        "read": true,
+        "edit": true
+      },
+      "ces_integration": {
+        "read": true,
+        "edit": true
+      },
+      "ces_search": {
+        "read": true,
+        "edit": false,
+        "action": true,
+        "preview": true,
+        "raw": true,
+        "trace": true
+      },
+      "ces_phishguard": {
+        "read": true,
+        "edit": false
+      },
+      "ces_settings": {
+        "read": true,
+        "edit": true
+      },
+      "ces_analytics": {
+        "read": true,
+        "edit": false
+      },
+      "vectorize": {
+        "read": true,
+        "edit": true
+      },
+      "query_cache": {
+        "read": true,
+        "edit": true
+      },
+      "integration": {
+        "read": true,
+        "edit": true,
+        "install": true
+      },
+      "access": {
+        "read": true,
+        "edit": true
+      },
+      "r2_bucket_item": {
+        "read": true,
+        "edit": true
+      },
+      "dex": {
+        "read": true,
+        "edit": true
+      },
+      "analytics": {
+        "read": true,
+        "edit": false
+      },
+      "zone_versioning": {
+        "read": true,
+        "edit": true
+      },
+      "ssl": {
+        "read": true,
+        "edit": true
+      },
+      "zaraz": {
+        "read": true,
+        "edit": true,
+        "publish": true
+      },
+      "fbm_acc": {
+        "read": false,
+        "edit": true
+      },
+      "http_applications": {
+        "read": true,
+        "edit": true
+      },
+      "api_gateway": {
+        "read": true,
+        "edit": true
+      },
+      "d1": {
+        "read": false,
+        "edit": true
+      },
+      "stream": {
+        "read": true,
+        "edit": true
+      },
+      "page_shield": {
+        "read": true,
+        "edit": true
+      },
+      "healthchecks": {
+        "read": true,
+        "edit": true
+      },
+      "web3": {
+        "read": true,
+        "edit": true
+      },
+      "r2_bucket": {
+        "read": true,
+        "edit": true
+      },
+      "image": {
+        "read": true,
+        "edit": true
+      },
+      "zone": {
+        "read": true,
+        "edit": true
+      },
+      "app": {
+        "read": false,
+        "edit": true
+      },
+      "cache_purge": {
+        "read": false,
+        "edit": true
+      },
+      "auditlogs": {
+        "read": true,
+        "edit": false
+      },
+      "member": {
+        "read": true,
+        "edit": false
+      },
+      "legal": {
+        "read": true,
+        "edit": false
+      }
+    }
+  }
+]

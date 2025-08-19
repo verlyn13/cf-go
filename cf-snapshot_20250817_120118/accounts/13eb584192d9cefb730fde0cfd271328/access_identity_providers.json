@@ -1,0 +1,18 @@
+[
+  {
+    "id": "a0ddac2d-3a66-4942-8d27-9a472f3f1ea0",
+    "type": "onetimepin",
+    "uid": "a0ddac2d-3a66-4942-8d27-9a472f3f1ea0",
+    "name": "",
+    "version": "6c08b340e54aaa262bee63278b8513c3",
+    "config": {
+      "redirect_url": "https://homezerotrust.cloudflareaccess.com/cdn-cgi/access/callback"
+    },
+    "scim_config": {
+      "enabled": false,
+      "user_deprovision": false,
+      "seat_deprovision": false,
+      "group_member_deprovision": false
+    }
+  }
+]

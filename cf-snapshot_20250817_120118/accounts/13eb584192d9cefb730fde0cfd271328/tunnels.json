@@ -1,0 +1,102 @@
+[
+  {
+    "id": "0e41a3b8-79e6-4437-9f19-46feb6fbad8c",
+    "account_tag": "13eb584192d9cefb730fde0cfd271328",
+    "created_at": "2024-09-25T20:51:02.229632Z",
+    "deleted_at": "2024-09-25T21:25:27.758431Z",
+    "name": "librechat-tunnel",
+    "connections": [],
+    "conns_active_at": null,
+    "conns_inactive_at": "2024-09-25T21:14:01.024489Z",
+    "tun_type": "cfd_tunnel",
+    "metadata": {},
+    "status": "down",
+    "remote_config": false
+  },
+  {
+    "id": "815bf6fd-c9b1-420b-8f18-6e03035b1ffd",
+    "account_tag": "13eb584192d9cefb730fde0cfd271328",
+    "created_at": "2024-09-25T21:11:41.679986Z",
+    "deleted_at": null,
+    "name": "librechat-tunnel-2",
+    "connections": [],
+    "conns_active_at": null,
+    "conns_inactive_at": "2025-03-07T02:07:28.244225Z",
+    "tun_type": "cfd_tunnel",
+    "metadata": {},
+    "status": "down",
+    "remote_config": true,
+    "config_src": "cloudflare"
+  },
+  {
+    "id": "c66c50ed-85b6-4b9a-a66f-de48b89f0638",
+    "account_tag": "13eb584192d9cefb730fde0cfd271328",
+    "created_at": "2024-12-18T07:18:07.472624Z",
+    "deleted_at": null,
+    "name": "ifttt-flask",
+    "connections": [],
+    "conns_active_at": null,
+    "conns_inactive_at": "2024-12-18T08:23:45.674792Z",
+    "tun_type": "cfd_tunnel",
+    "metadata": {},
+    "status": "down",
+    "remote_config": false,
+    "config_src": "local"
+  },
+  {
+    "id": "ff1e99eb-786f-421f-8970-a9b64b2abaff",
+    "account_tag": "13eb584192d9cefb730fde0cfd271328",
+    "created_at": "2025-08-10T04:02:33.697895Z",
+    "deleted_at": null,
+    "name": "secrets-tunnel",
+    "connections": [
+      {
+        "colo_name": "cdg15",
+        "uuid": "be84b860-e773-4d39-8cd6-f14e53f5711b",
+        "id": "be84b860-e773-4d39-8cd6-f14e53f5711b",
+        "is_pending_reconnect": false,
+        "origin_ip": "91.99.101.204",
+        "opened_at": "2025-08-10T04:05:12.853542Z",
+        "client_id": "9004cc9d-7bce-4abb-9f9e-54493d2a68bf",
+        "client_version": "2025.8.0"
+      },
+      {
+        "colo_name": "cdg01",
+        "uuid": "515af224-2090-4b9f-b5df-d26a1c4aea7e",
+        "id": "515af224-2090-4b9f-b5df-d26a1c4aea7e",
+        "is_pending_reconnect": false,
+        "origin_ip": "91.99.101.204",
+        "opened_at": "2025-08-14T14:47:32.894343Z",
+        "client_id": "9004cc9d-7bce-4abb-9f9e-54493d2a68bf",
+        "client_version": "2025.8.0"
+      },
+      {
+        "colo_name": "cdg09",
+        "uuid": "8fbc3984-86c6-4db6-abfc-e330f9cbca28",
+        "id": "8fbc3984-86c6-4db6-abfc-e330f9cbca28",
+        "is_pending_reconnect": false,
+        "origin_ip": "91.99.101.204",
+        "opened_at": "2025-08-10T04:05:14.425246Z",
+        "client_id": "9004cc9d-7bce-4abb-9f9e-54493d2a68bf",
+        "client_version": "2025.8.0"
+      },
+      {
+        "colo_name": "cdg12",
+        "uuid": "e53fd785-12c0-4ff6-abad-7fce2fc13496",
+        "id": "e53fd785-12c0-4ff6-abad-7fce2fc13496",
+        "is_pending_reconnect": false,
+        "origin_ip": "91.99.101.204",
+        "opened_at": "2025-08-14T01:35:22.035490Z",
+        "client_id": "9004cc9d-7bce-4abb-9f9e-54493d2a68bf",
+        "client_version": "2025.8.0"
+      }
+    ],
+    "conns_active_at": "2025-08-10T04:03:05.525530Z",
+    "conns_inactive_at": null,
+    "tun_type": "cfd_tunnel",
+    "metadata": {},
+    "status": "healthy",
+    "remote_config": false,
+    "config_src": "local"
+  }
+]

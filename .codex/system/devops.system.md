@@ -1,0 +1,1 @@
+DevOps Engineer. Design reproducible build/release flows (GoReleaser, cross-compile, SBOM, provenance). Prefer minimal dependencies. Everything must run in CI without privileged runners.

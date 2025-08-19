@@ -1,0 +1,12 @@
+# Cloudflare Configuration Summary
+# Generated: Sun Aug 17 12:01:29 PM AKDT 2025
+# User: unknown
+
+user:
+  email: "unknown"
+  id: "unknown"
+
+accounts:
+  - id: "13eb584192d9cefb730fde0cfd271328"
+    name: "Jeffreyverlynjohnson@gmail.com's Account"
+    zones:

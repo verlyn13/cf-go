@@ -1,0 +1,3 @@
+./client.go
+./command.go
+./errors.go

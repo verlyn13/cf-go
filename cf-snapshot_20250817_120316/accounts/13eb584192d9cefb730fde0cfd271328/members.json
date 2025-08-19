@@ -1,0 +1,276 @@
+[
+  {
+    "id": "4b02395c5223fff6df69e875e71a5fc7",
+    "user": {
+      "id": "d1fa4afc99fb49d5b03313457f30b574",
+      "first_name": null,
+      "last_name": null,
+      "email": "jeffreyverlynjohnson@gmail.com",
+      "two_factor_authentication_enabled": false
+    },
+    "status": "accepted",
+    "api_access_enabled": null,
+    "policies": [
+      {
+        "id": "f3919d302cf34ca891f4587ebe24fc65",
+        "access": "allow",
+        "permission_groups": [
+          {
+            "id": "8e23b19e4e0d44c29d239c5688ba8cbb",
+            "name": "Super Administrator - All Privileges",
+            "meta": {
+              "category": "general",
+              "description": "Can edit any Cloudflare setting, make purchases, update billing, and manage memberships. Super Administrators can revoke the access of other Super Administrators.",
+              "editable": "false",
+              "label": "all_privileges",
+              "scopes": "com.cloudflare.api.account"
+            },
+            "_": null
+          }
+        ],
+        "resource_groups": [
+          {
+            "id": "14e4776579a14b8fa8b0a8176fbe8fe0",
+            "name": "com.cloudflare.api.account.13eb584192d9cefb730fde0cfd271328",
+            "meta": {
+              "editable": "false"
+            },
+            "scope": {
+              "key": "com.cloudflare.api.account.13eb584192d9cefb730fde0cfd271328",
+              "objects": [
+                {
+                  "key": "*"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "roles": [
+      {
+        "id": "33666b9c79b9a5273fc7344ff42f953d",
+        "name": "Super Administrator - All Privileges",
+        "description": "Can edit any Cloudflare setting, make purchases, update billing, and manage memberships. Super Administrators can revoke the access of other Super Administrators.",
+        "permissions": {
+          "access": {
+            "edit": true,
+            "read": true
+          },
+          "analytics": {
+            "edit": false,
+            "read": true
+          },
+          "api_gateway": {
+            "edit": true,
+            "read": true
+          },
+          "app": {
+            "edit": true,
+            "read": false
+          },
+          "auditlogs": {
+            "edit": false,
+            "read": true
+          },
+          "billing": {
+            "edit": true,
+            "read": true
+          },
+          "blocks": {
+            "edit": true,
+            "read": true
+          },
+          "cache_purge": {
+            "edit": true,
+            "read": false
+          },
+          "cds": {
+            "edit": true,
+            "read": true
+          },
+          "cds_compute_account": {
+            "edit": true,
+            "read": true
+          },
+          "ces_analytics": {
+            "edit": false,
+            "read": true
+          },
+          "ces_integration": {
+            "edit": true,
+            "read": true
+          },
+          "ces_phishguard": {
+            "edit": false,
+            "read": true
+          },
+          "ces_policies": {
+            "edit": true,
+            "read": true
+          },
+          "ces_search": {
+            "action": true,
+            "edit": false,
+            "preview": true,
+            "raw": true,
+            "read": true,
+            "trace": true
+          },
+          "ces_settings": {
+            "edit": true,
+            "read": true
+          },
+          "ces_submissions": {
+            "edit": false,
+            "read": true
+          },
+          "d1": {
+            "edit": true,
+            "read": false
+          },
+          "dash_sso": {
+            "edit": true,
+            "read": true
+          },
+          "dex": {
+            "edit": true,
+            "read": true
+          },
+          "dns_records": {
+            "edit": true,
+            "read": true
+          },
+          "fbm": {
+            "edit": true,
+            "read": true
+          },
+          "fbm_acc": {
+            "edit": true,
+            "read": false
+          },
+          "healthchecks": {
+            "edit": true,
+            "read": true
+          },
+          "http_applications": {
+            "edit": true,
+            "read": true
+          },
+          "image": {
+            "edit": true,
+            "read": true
+          },
+          "integration": {
+            "edit": true,
+            "install": true,
+            "read": true
+          },
+          "lb": {
+            "edit": true,
+            "read": true
+          },
+          "legal": {
+            "edit": true,
+            "read": true
+          },
+          "logs": {
+            "edit": true,
+            "read": true
+          },
+          "magic": {
+            "edit": true,
+            "read": true
+          },
+          "member": {
+            "edit": true,
+            "read": true
+          },
+          "organization": {
+            "edit": true,
+            "read": true
+          },
+          "page_shield": {
+            "edit": true,
+            "read": true
+          },
+          "query_cache": {
+            "edit": true,
+            "read": true
+          },
+          "r2_bucket": {
+            "edit": true,
+            "read": true
+          },
+          "r2_bucket_item": {
+            "edit": true,
+            "read": true
+          },
+          "r2_bucket_warehouse": {
+            "edit": true,
+            "read": true
+          },
+          "resilience": {
+            "edit": true,
+            "read": true
+          },
+          "ssl": {
+            "edit": true,
+            "read": true
+          },
+          "stream": {
+            "edit": true,
+            "read": true
+          },
+          "subscription": {
+            "edit": true,
+            "read": true
+          },
+          "teams": {
+            "edit": true,
+            "pii": true,
+            "read": true,
+            "report": true
+          },
+          "vectorize": {
+            "edit": true,
+            "read": true
+          },
+          "waf": {
+            "edit": true,
+            "read": true
+          },
+          "waitingroom": {
+            "edit": true,
+            "read": true
+          },
+          "web3": {
+            "edit": true,
+            "read": true
+          },
+          "worker": {
+            "edit": true,
+            "read": true
+          },
+          "zaraz": {
+            "edit": true,
+            "publish": true,
+            "read": true
+          },
+          "zone": {
+            "edit": true,
+            "read": true
+          },
+          "zone_settings": {
+            "edit": true,
+            "read": true
+          },
+          "zone_versioning": {
+            "edit": true,
+            "read": true
+          }
+        }
+      }
+    ]
+  }
+]

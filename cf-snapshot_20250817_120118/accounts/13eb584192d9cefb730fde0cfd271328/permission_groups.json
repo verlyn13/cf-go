@@ -1,0 +1,1271 @@
+[
+  {
+    "id": "b60cc91e22e54235b0191b059eac9838",
+    "name": "Access for Infrastructure Target Admin",
+    "status": "V",
+    "meta": {
+      "category": "cf_one_and_zero_trust",
+      "description": "Can manage a single Cloudflare infrastructure access target.",
+      "label": "granular_infra_target_admin",
+      "scopes": "com.cloudflare.team.ztia.target"
+    },
+    "created_on": "2025-08-13T20:12:40.177179Z",
+    "modified_on": "2025-08-13T20:12:40.177179Z",
+    "_": 0
+  },
+  {
+    "id": "93bfefc58321459f8d0fbcd695dd7a21",
+    "name": "Email Security Policy Admin",
+    "status": "V",
+    "meta": {
+      "category": "cf_one_and_zero_trust",
+      "description": "Write access to Email Security Policies",
+      "label": "ces_email_security_policy_admin",
+      "scopes": "com.cloudflare.api.account"
+    },
+    "created_on": "2025-07-18T10:17:10.935543Z",
+    "modified_on": "2025-07-22T20:21:54.572634Z",
+    "_": 0
+  },
+  {
+    "id": "05de3906d34245b98a47e94967017f3f",
+    "name": "Realtime",
+    "status": "V",
+    "meta": {
+      "category": "developer_platform",
+      "description": "Grants access to Realtime configuration excluding sensitive data",
+      "label": "realtime",
+      "scopes": "com.cloudflare.api.account"
+    },
+    "created_on": "2025-07-10T12:52:09.513232Z",
+    "modified_on": "2025-07-10T12:57:09.624157Z",
+    "_": 0
+  },
+  {
+    "id": "1d2fc01062e14b8d893f2de176180a82",
+    "name": "Realtime Admin",
+    "status": "V",
+    "meta": {
+      "category": "developer_platform",
+      "description": "Grants admin access to Realtime configuration",
+      "label": "realtime_admin",
+      "scopes": "com.cloudflare.api.account"
+    },
+    "created_on": "2025-07-10T12:52:09.502305Z",
+    "modified_on": "2025-07-10T12:57:09.611298Z",
+    "_": 0
+  },
+  {
+    "id": "072f34e14de74abeab96931bb1a768bf",
+    "name": "Application Security Reports Read",
+    "status": "V",
+    "meta": {
+      "category": "app_security",
+      "description": "Can read Application Security Reports",
+      "label": "reports_application_security_report_read",
+      "scopes": "com.cloudflare.api.account"
+    },
+    "created_on": "2025-07-08T16:48:07.389337Z",
+    "modified_on": "2025-07-08T16:53:07.477814Z",
+    "_": 0
+  },
+  {
+    "id": "edc4cc794f1e4a9d88c498992156a0a0",
+    "name": "Workers Platform (Read-only)",
+    "status": "V",
+    "meta": {
+      "category": "developer_platform",
+      "description": "Can read all resources in the Workers Platform.",
+      "label": "worker_platform_read",
+      "scopes": "com.cloudflare.api.account"
+    },
+    "created_on": "2025-05-13T20:01:32.160052Z",
+    "modified_on": "2025-06-05T19:06:04.223141Z",
+    "_": 0
+  },
+  {
+    "id": "2bd4a5596858468f8f7001f2883dae43",
+    "name": "Cloudchamber Admin Read Only",
+    "status": "V",
+    "meta": {
+      "category": "developer_platform",
+      "description": "Can manage Cloudchamber deployments in read only mode",
+      "editable": "false",
+      "label": "cloudchamber_admin_readonly",
+      "scopes": "com.cloudflare.api.account"
+    },
+    "created_on": "2025-04-10T22:13:13.890315Z",
+    "modified_on": "2025-05-12T21:36:51.081483Z",
+    "_": 0
+  },
+  {
+    "id": "d45c5f8ff2b941afaff712f5c7d1f4c2",
+    "name": "Cloudchamber Admin",
+    "status": "V",
+    "meta": {
+      "category": "developer_platform",
+      "description": "Can manage Cloudchamber deployments",
+      "editable": "false",
+      "label": "cloudchamber_admin",
+      "scopes": "com.cloudflare.api.account"
+    },
+    "created_on": "2025-04-10T22:13:13.890315Z",
+    "modified_on": "2025-05-12T21:36:51.094267Z",
+    "_": 0
+  },
+  {
+    "id": "0eacc372c1484c479e56a4165b95ac36",
+    "name": "Secrets Store Reporter",
+    "status": "V",
+    "meta": {
+      "category": "app_security",
+      "description": "Can list all Secrets from the Secrets Store",
+      "editable": "false",
+      "label": "secrets_store_reporter",
+      "scopes": "com.cloudflare.api.account"
+    },
+    "created_on": "2025-04-02T21:10:27.053964Z",
+    "modified_on": "2025-05-12T21:36:51.128787Z",
+    "_": 0
+  },
+  {
+    "id": "756b9a2d193c493785722199501108bf",
+    "name": "Secrets Store Deployer",
+    "status": "V",
+    "meta": {
+      "category": "app_security",
+      "description": "Can deploy Secrets from the Secrets Store",
+      "editable": "false",
+      "label": "secrets_store_deployer",
+      "scopes": "com.cloudflare.api.account"
+    },
+    "created_on": "2025-04-02T21:10:27.053964Z",
+    "modified_on": "2025-05-12T21:36:51.135714Z",
+    "_": 0
+  },
+  {
+    "id": "e95672d8dbec4d2a908382b847200d62",
+    "name": "Secrets Store Admin",
+    "status": "V",
+    "meta": {
+      "category": "app_security",
+      "description": "Can perform all CRUD actions on a Secret from the Secrets Store",
+      "editable": "false",
+      "label": "secrets_store_admin",
+      "scopes": "com.cloudflare.api.account"
+    },
+    "created_on": "2025-04-02T21:10:27.053964Z",
+    "modified_on": "2025-05-12T21:36:51.143857Z",
+    "_": 0
+  },
+  {
+    "id": "27d030bf92ef4f52a9ac4c54a72e5987",
+    "name": "Cloudflare Zero Trust Secure DNS Locations Write",
+    "status": "V",
+    "meta": {
+      "category": "cf_one_and_zero_trust",
+      "description": "Can read any DNS Location data in teams but only edit secure DNS Locations",
+      "editable": "false",
+      "label": "teams_secure_location",
+      "scopes": "com.cloudflare.api.account"
+    },
+    "created_on": "2025-03-17T17:31:56.406445Z",
+    "modified_on": "2025-05-12T21:36:51.122203Z",
+    "_": 0
+  },
+  {
+    "id": "2f28d5132ab644cdbff24375b11a702e",
+    "name": "Brand Protection",
+    "status": "V",
+    "meta": {
+      "category": "app_security",
+      "description": "Grants access to abuse reports and brand protection",
+      "editable": "false",
+      "label": "brand_protection",
+      "scopes": "com.cloudflare.api.account"
+    },
+    "created_on": "2025-01-29T18:13:14.570526Z",
+    "modified_on": "2025-05-12T21:36:51.151356Z",
+    "_": 0
+  },
+  {
+    "id": "dfe1bb5cd2d448e8bf69d9adca41d47d",
+    "name": "Cloudforce One Read",
+    "status": "V",
+    "meta": {
+      "category": "app_security",
+      "description": "Grants read access to Cloudforce One",
+      "editable": "false",
+      "label": "cfone_read",
+      "scopes": "com.cloudflare.api.account"
+    },
+    "created_on": "2024-10-02T22:07:57.475903Z",
+    "modified_on": "2025-05-12T21:36:51.177317Z",
+    "_": 0
+  },
+  {
+    "id": "f40f0530e98346f8b0eb62bcbbcc3adb",
+    "name": "Cloudforce One Admin",
+    "status": "V",
+    "meta": {
+      "category": "app_security",
+      "description": "Grants write access to Cloudforce One",
+      "editable": "false",
+      "label": "cfone_admin",
+      "scopes": "com.cloudflare.api.account"
+    },
+    "created_on": "2024-10-02T22:07:57.475903Z",
+    "modified_on": "2025-05-12T21:36:51.184576Z",
+    "_": 0
+  },
+  {
+    "id": "b446806c7314472798f9364be7619455",
+    "name": "Email Security Reporting",
+    "status": "V",
+    "meta": {
+      "category": "cf_one_and_zero_trust",
+      "description": "Read access to CES Home, PhishGuard, and Submission Transparency",
+      "editable": "false",
+      "label": "ces_email_security_reporting",
+      "scopes": "com.cloudflare.api.account"
+    },
+    "created_on": "2024-06-18T22:58:56.565191Z",
+    "modified_on": "2025-05-12T21:36:51.208428Z",
+    "_": 0
+  },
+  {
+    "id": "3ad3a9ed71a2405cab2b81e4c5488be1",
+    "name": "Email Security Readonly",
+    "status": "V",
+    "meta": {
+      "category": "cf_one_and_zero_trust",
+      "description": "Read access to all of CES, cannot see Raw Email, take action on emails, or make Submissions (Requires Cloudflare Zero Trust PII)",
+      "editable": "false",
+      "label": "ces_email_security_readonly",
+      "scopes": "com.cloudflare.api.account"
+    },
+    "created_on": "2024-06-18T22:58:56.565191Z",
+    "modified_on": "2025-05-12T21:36:51.216984Z",
+    "_": 0
+  },
+  {
+    "id": "42f7377dedb84b16995efe881bb9d453",
+    "name": "Email Security Analyst",
+    "status": "V",
+    "meta": {
+      "category": "cf_one_and_zero_trust",
+      "description": "Write access to all of CES, except Settings which is read only (Requires Cloudflare Zero Trust PII)",
+      "editable": "false",
+      "label": "ces_email_security_analyst",
+      "scopes": "com.cloudflare.api.account"
+    },
+    "created_on": "2024-06-18T22:58:56.565191Z",
+    "modified_on": "2025-07-22T20:21:54.588222Z",
+    "_": 0
+  },
+  {
+    "id": "6724f553082248a48c3975dc82ec846b",
+    "name": "Email Configuration Admin",
+    "status": "V",
+    "meta": {
+      "category": "cf_one_and_zero_trust",
+      "description": "Write access to all of CES, CASB, DLP, Gateway and Tunnels, except Mail Preview, Raw Email, on-demand reports, actions on emails, and Submissions, Submission Transparency. (Requires Cloudflare Zero Trust PII)",
+      "editable": "false",
+      "label": "ces_email_config_admin",
+      "scopes": "com.cloudflare.api.account"
+    },
+    "created_on": "2024-06-18T22:58:56.565191Z",
+    "modified_on": "2025-07-22T20:21:54.607201Z",
+    "_": 0
+  },
+  {
+    "id": "fb91a691900046b6b1f29cf6237a5f71",
+    "name": "Email Integration Admin",
+    "status": "V",
+    "meta": {
+      "category": "cf_one_and_zero_trust",
+      "description": "Write access to CES account integration only, CASB, DLP, Gateway and Tunnels",
+      "editable": "false",
+      "label": "ces_email_integration_admin",
+      "scopes": "com.cloudflare.api.account"
+    },
+    "created_on": "2024-06-18T22:58:56.565191Z",
+    "modified_on": "2025-07-22T20:21:54.598771Z",
+    "_": 0
+  },
+  {
+    "id": "e713d034437c4c6d936daf981f29bf88",
+    "name": "Cache Domain Purge",
+    "status": "V",
+    "meta": {
+      "category": "app_performance",
+      "description": "Can purge the edge cache for a specific domain.",
+      "editable": "false",
+      "label": "cache_domain_purge",
+      "scopes": "com.cloudflare.api.account.zone"
+    },
+    "created_on": "2024-04-11T18:32:26.536193Z",
+    "modified_on": "2025-05-12T21:36:51.249767Z",
+    "_": 0
+  },
+  {
+    "id": "f15a31fae6c4433abbf43ad868aed734",
+    "name": "Vectorize Readonly",
+    "status": "V",
+    "meta": {
+      "category": "developer_platform",
+      "description": "Can read Vectorize database configurations.",
+      "editable": "false",
+      "label": "vectorize_readonly",
+      "scopes": "com.cloudflare.api.account"
+    },
+    "created_on": "2023-09-15T18:54:54.586294Z",
+    "modified_on": "2025-05-12T21:36:51.259005Z",
+    "_": 0
+  },
+  {
+    "id": "c40299dfa99048bd8ce9043afafc3034",
+    "name": "Vectorize Admin",
+    "status": "V",
+    "meta": {
+      "category": "developer_platform",
+      "description": "Can edit Vectorize database configurations.",
+      "editable": "false",
+      "label": "vectorize_admin",
+      "scopes": "com.cloudflare.api.account"
+    },
+    "created_on": "2023-09-15T18:54:54.586294Z",
+    "modified_on": "2025-05-12T21:36:51.267113Z",
+    "_": 0
+  },
+  {
+    "id": "c59bb8bb15474725ad76d6a176ac8db1",
+    "name": "Bot Management (Account-Wide)",
+    "status": "V",
+    "meta": {
+      "category": "app_security",
+      "description": "Can edit Bot Management Configuration for all domains on an account",
+      "editable": "false",
+      "label": "bot_management_account_wide",
+      "scopes": "com.cloudflare.api.account"
+    },
+    "created_on": "2023-09-08T19:04:25.462354Z",
+    "modified_on": "2025-05-12T21:36:51.274959Z",
+    "_": 0
+  },
+  {
+    "id": "44befc657c1d4ec3a257d67567b432df",
+    "name": "Bot Management",
+    "status": "V",
+    "meta": {
+      "category": "app_security",
+      "description": "Can edit a zone's Bot Management Configuration",
+      "editable": "false",
+      "label": "bot_management",
+      "scopes": "com.cloudflare.api.account.zone"
+    },
+    "created_on": "2023-08-24T22:46:09.720782Z",
+    "modified_on": "2025-05-12T21:36:51.283444Z",
+    "_": 0
+  },
+  {
+    "id": "cc8fa7eeb40045e4b58b3468266ded55",
+    "name": "Hyperdrive Readonly",
+    "status": "V",
+    "meta": {
+      "category": "developer_platform",
+      "description": "Can read Hyperdrive database configurations.",
+      "editable": "false",
+      "label": "query_cache_readonly",
+      "scopes": "com.cloudflare.api.account"
+    },
+    "created_on": "2023-08-24T22:46:09.720782Z",
+    "modified_on": "2025-05-12T21:36:51.310334Z",
+    "_": 0
+  },
+  {
+    "id": "4c01441b87174734ae833d067db2b348",
+    "name": "Hyperdrive Admin",
+    "status": "V",
+    "meta": {
+      "category": "developer_platform",
+      "description": "Can edit Hyperdrive database configurations.",
+      "editable": "false",
+      "label": "query_cache_admin",
+      "scopes": "com.cloudflare.api.account"
+    },
+    "created_on": "2023-08-24T22:46:09.720782Z",
+    "modified_on": "2025-05-12T21:36:51.319698Z",
+    "_": 0
+  },
+  {
+    "id": "036e5767654c48149b30a91c03f2e5c2",
+    "name": "Turnstile Read",
+    "status": "V",
+    "meta": {
+      "category": "app_security",
+      "description": "Grants read access to Turnstile",
+      "editable": "false",
+      "label": "turnstile_read",
+      "scopes": "com.cloudflare.api.account"
+    },
+    "created_on": "2023-08-14T17:14:30.961657Z",
+    "modified_on": "2025-05-12T21:36:51.293813Z",
+    "_": 0
+  },
+  {
+    "id": "c258d1a22bb243b09e4d4bc6b29f0197",
+    "name": "Turnstile",
+    "status": "V",
+    "meta": {
+      "category": "app_security",
+      "description": "Grants full access to Turnstile",
+      "editable": "false",
+      "label": "turnstile_admin",
+      "scopes": "com.cloudflare.api.account"
+    },
+    "created_on": "2023-08-14T17:14:30.961657Z",
+    "modified_on": "2025-05-12T21:36:51.301008Z",
+    "_": 0
+  },
+  {
+    "id": "f662acb8c11e443d89fdd225336cc994",
+    "name": "API Gateway Read",
+    "status": "V",
+    "meta": {
+      "category": "app_security",
+      "description": "Grants read access to API Gateway (including API Shield) for all domains in an account",
+      "editable": "false",
+      "label": "api_gateway_read",
+      "scopes": "com.cloudflare.api.account"
+    },
+    "created_on": "2023-08-04T18:47:58.687961Z",
+    "modified_on": "2025-05-12T21:36:51.345612Z",
+    "_": 0
+  },
+  {
+    "id": "6a5047f646c34525910f237abf5f0433",
+    "name": "API Gateway",
+    "status": "V",
+    "meta": {
+      "category": "app_security",
+      "description": "Grants full access to API Gateway (including API Shield) for all domains in an account",
+      "editable": "false",
+      "label": "api_gateway",
+      "scopes": "com.cloudflare.api.account"
+    },
+    "created_on": "2023-08-04T18:47:58.687961Z",
+    "modified_on": "2025-05-12T21:36:51.354761Z",
+    "_": 0
+  },
+  {
+    "id": "4757eb7bd807416ba3164efaae1d516e",
+    "name": "Domain API Gateway Read",
+    "status": "V",
+    "meta": {
+      "category": "app_security",
+      "description": "Grants read access to API Gateway (including API Shield)",
+      "editable": "false",
+      "label": "domain_api_gateway_read",
+      "scopes": "com.cloudflare.api.account.zone"
+    },
+    "created_on": "2023-08-04T18:47:58.687961Z",
+    "modified_on": "2025-05-12T21:36:51.326672Z",
+    "_": 0
+  },
+  {
+    "id": "7276dc8e5e31412297b6075e614a67dd",
+    "name": "Domain API Gateway",
+    "status": "V",
+    "meta": {
+      "category": "app_security",
+      "description": "Grants full access to API Gateway (including API Shield)",
+      "editable": "false",
+      "label": "domain_api_gateway",
+      "scopes": "com.cloudflare.api.account.zone"
+    },
+    "created_on": "2023-08-04T18:47:58.687961Z",
+    "modified_on": "2025-05-12T21:36:51.334862Z",
+    "_": 0
+  },
+  {
+    "id": "f2bfce71c75a4c1b86e288eb50549efc",
+    "name": "Cloudflare R2 Read",
+    "status": "V",
+    "meta": {
+      "category": "developer_platform",
+      "description": "Can read R2 buckets, objects, warehouses and associated configurations.",
+      "editable": "false",
+      "label": "r2_read_only",
+      "scopes": "com.cloudflare.api.account"
+    },
+    "created_on": "2023-08-04T18:47:58.687961Z",
+    "modified_on": "2025-05-12T21:36:51.36372Z",
+    "_": 0
+  },
+  {
+    "id": "e0d1f652c7d84d35a4e356734cad1c2b",
+    "name": "Cloudflare R2 Admin",
+    "status": "V",
+    "meta": {
+      "category": "developer_platform",
+      "description": "Can edit R2 buckets, objects, warehouses, and associated configurations.",
+      "editable": "false",
+      "label": "r2_admin",
+      "scopes": "com.cloudflare.api.account"
+    },
+    "created_on": "2023-08-04T18:47:58.687961Z",
+    "modified_on": "2025-05-12T21:36:51.372184Z",
+    "_": 0
+  },
+  {
+    "id": "2457a73d15924e53a952c7fad10608f3",
+    "name": "Page Shield Read",
+    "status": "V",
+    "meta": {
+      "category": "app_security",
+      "description": "Grants read access to Page Shield across the whole account",
+      "editable": "false",
+      "label": "page_shield_read",
+      "scopes": "com.cloudflare.api.account"
+    },
+    "created_on": "2023-06-21T20:32:20.68318Z",
+    "modified_on": "2025-05-12T21:36:51.380407Z",
+    "_": 0
+  },
+  {
+    "id": "20aa4bf3db5d4e3b8abf81395140d2dd",
+    "name": "Page Shield",
+    "status": "V",
+    "meta": {
+      "category": "app_security",
+      "description": "Grants write access to Page Shield for all domains in account",
+      "editable": "false",
+      "label": "page_shield",
+      "scopes": "com.cloudflare.api.account"
+    },
+    "created_on": "2023-06-21T20:32:20.68318Z",
+    "modified_on": "2025-05-12T21:36:51.387452Z",
+    "_": 0
+  },
+  {
+    "id": "1b6236cae9ec4156aaae43758d7c01cb",
+    "name": "Domain Page Shield Read",
+    "status": "V",
+    "meta": {
+      "category": "app_security",
+      "description": "Grants read access to Page Shield for domain",
+      "editable": "false",
+      "label": "domain_page_shield_read",
+      "scopes": "com.cloudflare.api.account.zone"
+    },
+    "created_on": "2023-06-21T20:32:20.68318Z",
+    "modified_on": "2025-05-12T21:36:51.395339Z",
+    "_": 0
+  },
+  {
+    "id": "6d5a15bbb1c84d6e8d74ea65de18dfde",
+    "name": "Domain Page Shield",
+    "status": "V",
+    "meta": {
+      "category": "app_security",
+      "description": "Grants write access to Page Shield for domain",
+      "editable": "false",
+      "label": "domain_page_shield",
+      "scopes": "com.cloudflare.api.account.zone"
+    },
+    "created_on": "2023-06-21T20:32:20.68318Z",
+    "modified_on": "2025-05-12T21:36:51.402758Z",
+    "_": 0
+  },
+  {
+    "id": "086efe51df864f939756a19b7ec5b324",
+    "name": "Cloudflare DEX",
+    "status": "V",
+    "meta": {
+      "category": "cf_one_and_zero_trust",
+      "description": "Can edit Cloudflare DEX",
+      "editable": "false",
+      "label": "teams_dex",
+      "scopes": "com.cloudflare.api.account"
+    },
+    "created_on": "2023-03-21T21:17:04.032767Z",
+    "modified_on": "2025-05-12T21:36:51.410675Z",
+    "_": 0
+  },
+  {
+    "id": "d658f06e1bfd4db1b9be75f866671ebb",
+    "name": "Zone Versioning Read (Account-Wide)",
+    "status": "V",
+    "meta": {
+      "category": "general",
+      "description": "Can view Zone Versioning for all domains in account",
+      "editable": "false",
+      "label": "zone_versioning_read_account_wide",
+      "scopes": "com.cloudflare.api.account"
+    },
+    "created_on": "2023-01-21T01:49:20.625353Z",
+    "modified_on": "2025-05-12T21:36:51.427476Z",
+    "_": 0
+  },
+  {
+    "id": "ff9304c53c6441c683a9a2b0a277d386",
+    "name": "Zone Versioning (Account-Wide)",
+    "status": "V",
+    "meta": {
+      "category": "general",
+      "description": "Can view and edit Zone Versioning for all domains in account",
+      "editable": "false",
+      "label": "zone_versioning_account_wide",
+      "scopes": "com.cloudflare.api.account"
+    },
+    "created_on": "2023-01-21T01:49:20.625353Z",
+    "modified_on": "2025-05-12T21:36:51.418062Z",
+    "_": 0
+  },
+  {
+    "id": "799e2611cdbe47da8ec3a5c880f301cf",
+    "name": "Domain Waiting Room Admin",
+    "status": "V",
+    "meta": {
+      "category": "app_performance",
+      "description": "Can edit waiting rooms configuration.",
+      "editable": "false",
+      "label": "zone_waiting_room_admin",
+      "scopes": "com.cloudflare.api.account.zone"
+    },
+    "created_on": "2023-01-10T21:01:54.564675Z",
+    "modified_on": "2025-05-12T21:36:51.435972Z",
+    "_": 0
+  },
+  {
+    "id": "2c9401002e4c48d4a1eb1240c5fc5ba7",
+    "name": "Domain Waiting Room Read",
+    "status": "V",
+    "meta": {
+      "category": "app_performance",
+      "description": "Can read waiting rooms configuration.",
+      "editable": "false",
+      "label": "zone_waiting_room_readonly",
+      "scopes": "com.cloudflare.api.account.zone"
+    },
+    "created_on": "2023-01-10T21:01:54.564675Z",
+    "modified_on": "2025-05-12T21:36:51.44698Z",
+    "_": 0
+  },
+  {
+    "id": "6795348d3cef44a0be48be200828858b",
+    "name": "Minimal Account Access",
+    "status": "V",
+    "meta": {
+      "category": "general",
+      "description": "Can view account, and nothing else",
+      "editable": "false",
+      "label": "minimal_account_access",
+      "scopes": "com.cloudflare.api.account"
+    },
+    "created_on": "2023-01-03T20:23:01.853822Z",
+    "modified_on": "2025-05-12T21:36:51.458426Z",
+    "_": 0
+  },
+  {
+    "id": "d6543484f53d4612a8bb577439169f72",
+    "name": "Zone Versioning",
+    "status": "V",
+    "meta": {
+      "category": "general",
+      "description": "Grants full access to Zone Versioning",
+      "editable": "false",
+      "label": "zone_versioning",
+      "scopes": "com.cloudflare.api.account.zone"
+    },
+    "created_on": "2023-01-03T20:23:01.853822Z",
+    "modified_on": "2025-05-12T21:36:51.467314Z",
+    "_": 0
+  },
+  {
+    "id": "01a5d978c1f44ab78951b45354107a04",
+    "name": "Zone Versioning Read",
+    "status": "V",
+    "meta": {
+      "category": "general",
+      "description": "Grants read-only access to Zone Versioning",
+      "editable": "false",
+      "label": "zone_versioning_read",
+      "scopes": "com.cloudflare.api.account.zone"
+    },
+    "created_on": "2023-01-03T20:23:01.853822Z",
+    "modified_on": "2025-05-12T21:36:51.476395Z",
+    "_": 0
+  },
+  {
+    "id": "f3f2473673b149e6a8b53d182dbf3e81",
+    "name": "Zaraz Edit",
+    "status": "V",
+    "meta": {
+      "category": "developer_platform",
+      "description": "Can edit Zaraz configuration.",
+      "editable": "false",
+      "label": "zaraz_edit",
+      "scopes": "com.cloudflare.api.account"
+    },
+    "created_on": "2022-11-21T23:30:24.024779Z",
+    "modified_on": "2023-01-05T19:43:47.006079Z",
+    "_": 0
+  },
+  {
+    "id": "b3dae31ebc9a4573943c475576fe03a5",
+    "name": "Waiting Room Admin",
+    "status": "V",
+    "meta": {
+      "category": "app_performance",
+      "description": "Can edit waiting rooms configuration.",
+      "editable": "false",
+      "label": "waiting_room_admin",
+      "scopes": "com.cloudflare.api.account"
+    },
+    "created_on": "2022-11-17T20:29:53.283453Z",
+    "modified_on": "2025-05-12T21:36:51.485029Z",
+    "_": 0
+  },
+  {
+    "id": "6ea34564715143d288e9ab830ad4485b",
+    "name": "Waiting Room Read",
+    "status": "V",
+    "meta": {
+      "category": "app_performance",
+      "description": "Can read waiting rooms configuration.",
+      "editable": "false",
+      "label": "waiting_room_readonly",
+      "scopes": "com.cloudflare.api.account"
+    },
+    "created_on": "2022-11-17T20:29:53.283453Z",
+    "modified_on": "2025-05-12T21:36:51.494346Z",
+    "_": 0
+  },
+  {
+    "id": "d27089fbc0e54f0885a5976f43aa6138",
+    "name": "Magic Network Monitoring Admin",
+    "status": "V",
+    "meta": {
+      "category": "network_services_and_magic",
+      "description": "Can view, edit, create, and delete MNM configuration",
+      "editable": "false",
+      "label": "fbm_admin",
+      "scopes": "com.cloudflare.api.account"
+    },
+    "created_on": "2022-09-01T17:55:49.723253Z",
+    "modified_on": "2025-05-12T21:36:51.504678Z",
+    "_": 0
+  },
+  {
+    "id": "6ca015c8f17243ec9a17e1cccbe8ce38",
+    "name": "Magic Network Monitoring",
+    "status": "V",
+    "meta": {
+      "category": "network_services_and_magic",
+      "description": "Can view and edit MNM configuration",
+      "editable": "false",
+      "label": "fbm_user",
+      "scopes": "com.cloudflare.api.account"
+    },
+    "created_on": "2022-09-01T17:55:49.723253Z",
+    "modified_on": "2025-05-12T21:36:51.512338Z",
+    "_": 0
+  },
+  {
+    "id": "4fcdfb31bbf145edaca18ebb421f85de",
+    "name": "Magic Network Monitoring Read-Only",
+    "status": "V",
+    "meta": {
+      "category": "network_services_and_magic",
+      "description": "Can view MNM configuration",
+      "editable": "false",
+      "label": "fbm_user_read",
+      "scopes": "com.cloudflare.api.account"
+    },
+    "created_on": "2022-09-01T17:55:49.723253Z",
+    "modified_on": "2025-05-12T21:36:51.521431Z",
+    "_": 0
+  },
+  {
+    "id": "4d2c224037764ae3bbc85ed0c986009b",
+    "name": "Network Services Write (Magic)",
+    "status": "V",
+    "meta": {
+      "category": "network_services_and_magic",
+      "description": "Grants write access to conduit-api tunnels and routes",
+      "editable": "false",
+      "label": "magic_user",
+      "scopes": "com.cloudflare.api.account"
+    },
+    "created_on": "2022-08-12T21:38:07.587547Z",
+    "modified_on": "2025-05-12T21:36:51.529403Z",
+    "_": 0
+  },
+  {
+    "id": "c695c6a83d5e4fa5afb50d66dda69a98",
+    "name": "Network Services Read (Magic)",
+    "status": "V",
+    "meta": {
+      "category": "network_services_and_magic",
+      "description": "Grants read access to conduit-api tunnels and routes",
+      "editable": "false",
+      "label": "magic_user_read",
+      "scopes": "com.cloudflare.api.account"
+    },
+    "created_on": "2022-08-12T21:38:07.587547Z",
+    "modified_on": "2025-05-12T21:36:51.539701Z",
+    "_": 0
+  },
+  {
+    "id": "521da3c731144bbbb7f8789e5ddfe8af",
+    "name": "HTTP Applications",
+    "status": "V",
+    "meta": {
+      "category": "general",
+      "description": "Grants full access to HTTP Applications",
+      "editable": "false",
+      "label": "http_applications",
+      "scopes": "com.cloudflare.api.account"
+    },
+    "created_on": "2022-07-27T16:47:34.099436Z",
+    "modified_on": "2025-05-12T21:36:51.5496Z",
+    "_": 0
+  },
+  {
+    "id": "0da6404c048a404db7b1baf83f9ccf90",
+    "name": "HTTP Applications Read",
+    "status": "V",
+    "meta": {
+      "category": "general",
+      "description": "Grants read-only access to HTTP Applications",
+      "editable": "false",
+      "label": "http_applications_read",
+      "scopes": "com.cloudflare.api.account"
+    },
+    "created_on": "2022-07-27T16:47:34.099436Z",
+    "modified_on": "2025-05-12T21:36:51.558825Z",
+    "_": 0
+  },
+  {
+    "id": "70cbea96c1764a40b221b1524cc3b30d",
+    "name": "Trust and Safety",
+    "status": "V",
+    "meta": {
+      "category": "general",
+      "description": "Grants access to view and request reviews for blocks on Dashboard",
+      "editable": "false",
+      "label": "trust_and_safety",
+      "scopes": "com.cloudflare.api.account"
+    },
+    "created_on": "2022-07-27T16:47:34.099436Z",
+    "modified_on": "2025-05-12T21:36:51.56732Z",
+    "_": 0
+  },
+  {
+    "id": "0f2652f319f945dfb49fefffef802d17",
+    "name": "Zaraz Admin",
+    "status": "V",
+    "meta": {
+      "category": "developer_platform",
+      "description": "Can edit and publish Zaraz configuration.",
+      "editable": "false",
+      "label": "zaraz_admin",
+      "scopes": "com.cloudflare.api.account"
+    },
+    "created_on": "2022-07-25T18:12:58.843173Z",
+    "modified_on": "2025-05-12T21:36:51.62546Z",
+    "_": 0
+  },
+  {
+    "id": "d2afaa33feba4b6182c0135b7219ad74",
+    "name": "Zaraz Readonly",
+    "status": "V",
+    "meta": {
+      "category": "developer_platform",
+      "description": "Can read Zaraz configuration.",
+      "editable": "false",
+      "label": "zaraz_readonly",
+      "scopes": "com.cloudflare.api.account"
+    },
+    "created_on": "2022-07-25T18:12:58.843173Z",
+    "modified_on": "2025-05-12T21:36:51.606331Z",
+    "_": 0
+  },
+  {
+    "id": "269b745ce4ea4f86b54cae2f5238b08c",
+    "name": "Cloudflare Images",
+    "status": "V",
+    "meta": {
+      "category": "developer_platform",
+      "description": "Can edit Cloudflare Images assets",
+      "editable": "false",
+      "label": "images_write",
+      "scopes": "com.cloudflare.api.account"
+    },
+    "created_on": "2022-03-23T23:47:46.228595Z",
+    "modified_on": "2025-05-12T21:36:51.644862Z",
+    "_": 0
+  },
+  {
+    "id": "215b1762a48f4a51bed10fee5c4d1d7d",
+    "name": "Cloudflare Gateway",
+    "status": "V",
+    "meta": {
+      "category": "cf_one_and_zero_trust",
+      "description": "Can edit Cloudflare Gateway and read Access.",
+      "editable": "false",
+      "label": "gateway_admin",
+      "scopes": "com.cloudflare.api.account"
+    },
+    "created_on": "2022-03-23T23:47:46.228595Z",
+    "modified_on": "2025-05-12T21:36:51.63339Z",
+    "_": 0
+  },
+  {
+    "id": "3c5f2b3f5f1d4b7ea18f31dfec38b97a",
+    "name": "Cloudflare Zero Trust Reporting",
+    "status": "V",
+    "meta": {
+      "category": "cf_one_and_zero_trust",
+      "description": "Can access Cloudflare for Zero Trust reporting data.",
+      "editable": "false",
+      "label": "teams_report",
+      "scopes": "com.cloudflare.api.account"
+    },
+    "created_on": "2022-03-23T23:47:46.228595Z",
+    "modified_on": "2025-05-12T21:36:51.661919Z",
+    "_": 0
+  },
+  {
+    "id": "6dddc4763b2646c89491898cface4aa1",
+    "name": "Cloudflare Zero Trust Read Only",
+    "status": "V",
+    "meta": {
+      "category": "cf_one_and_zero_trust",
+      "description": "Can access Cloudflare for Zero Trust read only mode.",
+      "editable": "false",
+      "label": "teams_read",
+      "scopes": "com.cloudflare.api.account"
+    },
+    "created_on": "2022-03-23T23:47:46.228595Z",
+    "modified_on": "2025-05-12T21:36:51.670365Z",
+    "_": 0
+  },
+  {
+    "id": "5ac2b0d9b54d4ff78e99342191cb7114",
+    "name": "Cloudflare Zero Trust",
+    "status": "V",
+    "meta": {
+      "category": "cf_one_and_zero_trust",
+      "description": "Can edit Cloudflare Zero Trust.",
+      "editable": "false",
+      "label": "teams_admin",
+      "scopes": "com.cloudflare.api.account"
+    },
+    "created_on": "2022-03-23T23:47:46.228595Z",
+    "modified_on": "2025-05-12T21:36:51.680643Z",
+    "_": 0
+  },
+  {
+    "id": "87191d478e9342a09cf8b587756f5ed3",
+    "name": "Cloudflare Zero Trust PII",
+    "status": "V",
+    "meta": {
+      "category": "cf_one_and_zero_trust",
+      "description": "Can access Cloudflare Zero Trust PII.",
+      "editable": "false",
+      "label": "teams_pii",
+      "scopes": "com.cloudflare.api.account"
+    },
+    "created_on": "2022-03-23T23:47:46.228595Z",
+    "modified_on": "2025-05-12T21:36:51.653672Z",
+    "_": 0
+  },
+  {
+    "id": "132c52e7e6654b999c183cfcbafd37d7",
+    "name": "Domain DNS",
+    "status": "V",
+    "meta": {
+      "category": "app_performance",
+      "description": "Grants access to edit DNS settings for zones in an account.",
+      "editable": "false",
+      "label": "domain_dns_admin",
+      "scopes": "com.cloudflare.api.account.zone"
+    },
+    "created_on": "2020-10-13T12:42:59.660479Z",
+    "modified_on": "2025-05-12T21:36:51.692456Z",
+    "_": 0
+  },
+  {
+    "id": "98d2b0c4bd3b4a2c842fcd2a81273ee9",
+    "name": "Domain Administrator Read Only",
+    "status": "V",
+    "meta": {
+      "category": "general",
+      "description": "Grants read-only access to zones in an account, and read-only access to account-wide Firewall, Access, and Worker resources.",
+      "editable": "false",
+      "label": "domain_admin_readonly",
+      "scopes": "com.cloudflare.api.account.zone"
+    },
+    "created_on": "2020-10-13T12:42:59.660479Z",
+    "modified_on": "2025-05-12T21:36:51.70209Z",
+    "_": 0
+  },
+  {
+    "id": "a5e5061418ea445fbba04aac57f359a8",
+    "name": "Domain Administrator",
+    "status": "V",
+    "meta": {
+      "category": "general",
+      "description": "Grants full access to zones in an account, as well as account-wide Firewall, Access, and Worker resources.",
+      "editable": "false",
+      "label": "domain_admin",
+      "scopes": "com.cloudflare.api.account.zone"
+    },
+    "created_on": "2020-10-13T12:42:59.660479Z",
+    "modified_on": "2025-05-12T21:36:51.715253Z",
+    "_": 0
+  },
+  {
+    "id": "8e23b19e4e0d44c29d239c5688ba8cbb",
+    "name": "Super Administrator - All Privileges",
+    "status": "V",
+    "meta": {
+      "category": "general",
+      "description": "Can edit any Cloudflare setting, make purchases, update billing, and manage memberships. Super Administrators can revoke the access of other Super Administrators.",
+      "editable": "false",
+      "label": "all_privileges",
+      "scopes": "com.cloudflare.api.account"
+    },
+    "created_on": "2020-10-13T12:42:59.660479Z",
+    "modified_on": "2025-05-12T21:36:51.891598Z",
+    "_": 0
+  },
+  {
+    "id": "034010e76df74fa3ad92211138db5018",
+    "name": "SSL/TLS, Caching, Performance, Page Rules, and Customization",
+    "status": "V",
+    "meta": {
+      "category": "app_performance",
+      "description": "Can edit most Cloudflare settings except for DNS and Firewall.",
+      "editable": "false",
+      "label": "caching_performance_pagerules_customize",
+      "scopes": "com.cloudflare.api.account"
+    },
+    "created_on": "2020-10-13T12:42:59.660479Z",
+    "modified_on": "2025-05-12T21:36:51.839633Z",
+    "_": 0
+  },
+  {
+    "id": "2b3124552acd4fe390a35883e20745c2",
+    "name": "Log Share Reader",
+    "status": "V",
+    "meta": {
+      "category": "analytics_and_logs",
+      "description": "Can read Enterprise Log Share.",
+      "editable": "false",
+      "label": "raw_logs_access",
+      "scopes": "com.cloudflare.api.account"
+    },
+    "created_on": "2020-10-13T12:42:59.660479Z",
+    "modified_on": "2025-05-12T21:36:51.822313Z",
+    "_": 0
+  },
+  {
+    "id": "1d0192fb3eec4ae8a9c6d9a402c275ce",
+    "name": "Log Share",
+    "status": "V",
+    "meta": {
+      "category": "analytics_and_logs",
+      "description": "Can edit Log Share configuration.",
+      "editable": "false",
+      "label": "logs_admin",
+      "scopes": "com.cloudflare.api.account"
+    },
+    "created_on": "2020-10-13T12:42:59.660479Z",
+    "modified_on": "2025-05-12T21:36:51.753051Z",
+    "_": 0
+  },
+  {
+    "id": "dbb7213ddb854cdc9d015febfebb290d",
+    "name": "Load Balancer",
+    "status": "V",
+    "meta": {
+      "category": "app_performance",
+      "description": "Can edit Load Balancers, Pools, Origins, and Health Checks.",
+      "editable": "false",
+      "label": "load_balancer_admin",
+      "scopes": "com.cloudflare.api.account"
+    },
+    "created_on": "2020-10-13T12:42:59.660479Z",
+    "modified_on": "2025-05-12T21:36:51.811547Z",
+    "_": 0
+  },
+  {
+    "id": "10515a9267294c2e8dd974332556a33b",
+    "name": "Firewall",
+    "status": "V",
+    "meta": {
+      "category": "app_security",
+      "description": "Can edit WAF, IP Firewall, and Zone Lockdown settings.",
+      "editable": "false",
+      "label": "waf_admin",
+      "scopes": "com.cloudflare.api.account"
+    },
+    "created_on": "2020-10-13T12:42:59.660479Z",
+    "modified_on": "2025-05-12T21:36:51.86583Z",
+    "_": 0
+  },
+  {
+    "id": "49ce85367bae433b9f0717ed4fea5c74",
+    "name": "DNS",
+    "status": "V",
+    "meta": {
+      "category": "app_performance",
+      "description": "Can edit DNS records.",
+      "editable": "false",
+      "label": "dns_admin",
+      "scopes": "com.cloudflare.api.account"
+    },
+    "created_on": "2020-10-13T12:42:59.660479Z",
+    "modified_on": "2025-05-12T21:36:51.881339Z",
+    "_": 0
+  },
+  {
+    "id": "bc5ec81e4beb40b9bd71493707ea4b80",
+    "name": "Workers Platform Admin",
+    "status": "V",
+    "meta": {
+      "category": "developer_platform",
+      "description": "Can create, read, update and delete all resources in the Workers Platform.",
+      "editable": "false",
+      "label": "worker_admin",
+      "scopes": "com.cloudflare.api.account"
+    },
+    "created_on": "2020-10-13T12:42:59.660479Z",
+    "modified_on": "2025-06-05T19:06:04.241089Z",
+    "_": 0
+  },
+  {
+    "id": "c4a80231e09442ceab99a510a5ac46b3",
+    "name": "Cloudflare Stream",
+    "status": "V",
+    "meta": {
+      "category": "developer_platform",
+      "description": "Can edit Cloudflare Stream media.",
+      "editable": "false",
+      "label": "stream_admin",
+      "scopes": "com.cloudflare.api.account"
+    },
+    "created_on": "2020-10-13T12:42:59.660479Z",
+    "modified_on": "2025-05-12T21:36:51.762867Z",
+    "_": 0
+  },
+  {
+    "id": "09183a2ba736489fa15ad192575dd134",
+    "name": "Cloudflare Access",
+    "status": "V",
+    "meta": {
+      "category": "cf_one_and_zero_trust",
+      "description": "Can edit Cloudflare Access.",
+      "editable": "false",
+      "label": "access_admin",
+      "scopes": "com.cloudflare.api.account"
+    },
+    "created_on": "2020-10-13T12:42:59.660479Z",
+    "modified_on": "2025-05-12T21:36:51.770892Z",
+    "_": 0
+  },
+  {
+    "id": "7be68eafa6db411891a3717d2dc5d56c",
+    "name": "Cache Purge",
+    "status": "V",
+    "meta": {
+      "category": "app_performance",
+      "description": "Can purge the edge cache.",
+      "editable": "false",
+      "label": "cache_purge",
+      "scopes": "com.cloudflare.api.account"
+    },
+    "created_on": "2020-10-13T12:42:59.660479Z",
+    "modified_on": "2025-05-12T21:36:51.830429Z",
+    "_": 0
+  },
+  {
+    "id": "35c29e7b93bc4caa8a47857aedea7fd6",
+    "name": "Billing",
+    "status": "V",
+    "meta": {
+      "category": "general",
+      "description": "Can edit the account’s billing profile and subscriptions.",
+      "editable": "false",
+      "label": "billing_admin",
+      "scopes": "com.cloudflare.api.account"
+    },
+    "created_on": "2020-10-13T12:42:59.660479Z",
+    "modified_on": "2025-05-15T17:04:42.430003Z",
+    "_": 0
+  },
+  {
+    "id": "0a5ddcbf92a5430599aeec18d2a88ce0",
+    "name": "Audit Logs Viewer",
+    "status": "V",
+    "meta": {
+      "category": "analytics_and_logs",
+      "description": "Can view Audit Logs",
+      "editable": "false",
+      "label": "audit_logs_viewer",
+      "scopes": "com.cloudflare.api.account"
+    },
+    "created_on": "2020-10-13T12:42:59.660479Z",
+    "modified_on": "2025-05-12T21:36:51.728668Z",
+    "_": 0
+  },
+  {
+    "id": "9ac5632ae4f449938fc2ed64a20af22c",
+    "name": "Analytics",
+    "status": "V",
+    "meta": {
+      "category": "analytics_and_logs",
+      "description": "Can read Analytics.",
+      "editable": "false",
+      "label": "analytics",
+      "scopes": "com.cloudflare.api.account"
+    },
+    "created_on": "2020-10-13T12:42:59.660479Z",
+    "modified_on": "2025-05-12T21:36:51.855197Z",
+    "_": 0
+  },
+  {
+    "id": "f4df4017f4334b30a868883046a18a9d",
+    "name": "Administrator Read Only",
+    "status": "V",
+    "meta": {
+      "category": "general",
+      "description": "Can access the full account in read only mode",
+      "editable": "false",
+      "label": "admin_readonly",
+      "scopes": "com.cloudflare.api.account"
+    },
+    "created_on": "2020-10-13T12:42:59.660479Z",
+    "modified_on": "2025-05-12T21:36:51.736919Z",
+    "_": 0
+  },
+  {
+    "id": "201e1f6a044241d9b27fe344e1baee06",
+    "name": "Administrator",
+    "status": "V",
+    "meta": {
+      "category": "general",
+      "description": "Can access the full account, except for membership management and billing.",
+      "editable": "false",
+      "label": "admin",
+      "scopes": "com.cloudflare.api.account"
+    },
+    "created_on": "2020-10-13T12:42:59.660479Z",
+    "modified_on": "2025-05-12T21:36:51.791932Z",
+    "_": 0
+  }
+]

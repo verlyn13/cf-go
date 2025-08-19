@@ -1,0 +1,9 @@
+# Terraform Variables for Cloudflare
+# Generated from discovery
+
+# Primary account
+cloudflare_account_id = "13eb584192d9cefb730fde0cfd271328"
+
+# Zone IDs
+zones = {
+}

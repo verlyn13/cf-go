@@ -1,0 +1,5 @@
+# Cloudflare project configuration
+PROJECT_NAME=your-project
+# Set your primary zone for this project (e.g., example.com)
+ZONE=example.com
+

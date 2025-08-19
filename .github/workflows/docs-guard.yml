@@ -1,0 +1,19 @@
+name: Docs Guard
+
+on:
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  docs-guard:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Guard against ambiguous 'cf' in docs
+        run: |
+          set -euo pipefail
+          # Allow 'cf-go'; flag bare 'cf ' in README.md and docs/**/*.md unless legend present
+          if grep -RInE '\bcf\s' README.md docs 2>/dev/null | grep -v 'cf-go' ; then
+            echo "Docs must use 'cf-go' or include the command legend." >&2
+            exit 1
+          fi

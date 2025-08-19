@@ -1,0 +1,207 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# cf-go / Codex Project Config
+# Purpose: role-focused profiles, commands, and safe tools for an
+# enterprise-grade Cloudflare CLI. Date: 2025-08-18
+# ─────────────────────────────────────────────────────────────────────────────
+
+[project]
+name    = "cf-go"
+purpose = "Premier Cloudflare CLI with strong testing, security, docs, and UX"
+
+# Defaults inherit from your global config; we only override what we need here.
+[defaults]
+model             = "gpt-5"
+temperature       = 0.3
+max_output_tokens = 4096
+approval          = "on-request"
+stream            = true
+timeout_seconds   = 120
+retries           = 1
+json_mode         = "auto"
+
+[cost]
+enable           = true
+max_usd_per_run  = 1.00
+max_usd_per_day  = 15.00
+warn_at_usd      = 0.50
+
+[paths]
+# Keep project artifacts inside repo (ignored via .gitignore below)
+runs      = "./.codex/runs"
+logs      = "./.codex/logs"
+templates = "./.codex/templates"
+system    = "./.codex/system"
+tools     = "./.codex/tools"
+
+# System prompts local to project (composable with your global ones)
+[system_prompts]
+architect = "architect.system.md"
+qa        = "qa.system.md"
+writer    = "writer.system.md"
+seceng    = "seceng.system.md"
+devops    = "devops.system.md"
+cfapi     = "cfapi.system.md"
+
+# ─────────────────────────────────────────────────────────────────────────────
+# ROLE-FOCUSED PROFILES
+# ─────────────────────────────────────────────────────────────────────────────
+
+# 1) Senior Go Architect
+[profiles.architect]
+model             = "gpt-5"
+temperature       = 0.25
+max_output_tokens = 8192
+system_prompt     = "architect.system.md"
+approval          = "on-request"
+
+# 2) QA / Test Engineer
+[profiles.qa]
+model             = "gpt-5"
+temperature       = 0.2
+max_output_tokens = 6144
+system_prompt     = "qa.system.md"
+approval          = "on-request"
+json_mode         = "force"  # structured plans/checklists
+
+# 3) Technical Writer
+[profiles.writer]
+model             = "gpt-5-mini"
+temperature       = 0.45
+max_output_tokens = 6144
+system_prompt     = "writer.system.md"
+approval          = "on-request"
+
+# Growth roles
+[profiles.devops]
+model             = "gpt-5"
+temperature       = 0.25
+system_prompt     = "devops.system.md"
+approval          = "on-request"
+
+[profiles.security]
+model             = "gpt-5"
+temperature       = 0.2
+system_prompt     = "seceng.system.md"
+approval          = "on-request"
+json_mode         = "force"
+
+[profiles.cfapi]
+model             = "gpt-5-mini"
+temperature       = 0.3
+system_prompt     = "cfapi.system.md"
+approval          = "on-request"
+
+# CI: strict, deterministic, JSON-only
+[profiles.ci]
+model             = "gpt-5"
+temperature       = 0.1
+json_mode         = "force"
+approval          = "never"
+timeout_seconds   = 90
+retries           = 0
+max_output_tokens = 2048
+
+# Speed lane for quick triage
+[profiles.speed]
+model             = "gpt-5-mini"
+temperature       = 0.25
+approval          = "on-request"
+max_output_tokens = 2048
+
+# ─────────────────────────────────────────────────────────────────────────────
+# COMMAND SHORTCUTS → templates under ./.codex/templates
+# Each command sets a sensible default profile per role/task.
+# ─────────────────────────────────────────────────────────────────────────────
+
+[commands]
+# Architecture & API surface
+arch-audit        = { template = "arch_audit.md",        default_profile = "architect" }
+api-gap           = { template = "api_gap.md",            default_profile = "cfapi" }
+rfc               = { template = "rfc.md",                default_profile = "architect" }
+
+# Testing bootstrap and plans
+test-bootstrap    = { template = "test_bootstrap.md",     default_profile = "qa" }
+test-plan         = { template = "test_plan.md",          default_profile = "qa" }
+coverage-gate     = { template = "coverage_gate.md",      default_profile = "ci" }
+
+# Security & compliance
+threat-model      = { template = "threat_model.md",       default_profile = "security" }
+rbac-plan         = { template = "rbac_plan.md",          default_profile = "security" }
+audit-logging     = { template = "audit_logging.md",      default_profile = "security" }
+
+# DevOps & releases
+release-pipeline  = { template = "release_pipeline.md",   default_profile = "devops" }
+release-notes     = { template = "release_notes.md",      default_profile = "writer" }
+
+# Documentation
+docs-outline      = { template = "docs_outline.md",       default_profile = "writer" }
+manpages          = { template = "manpages.md",           default_profile = "writer" }
+
+# UX polish (terminal output design)
+ux-cli            = { template = "ux_cli.md",             default_profile = "architect" }
+
+# Terraform / K8s extensions (specialist teams)
+tf-integration    = { template = "tf_integration.md",     default_profile = "architect" }
+k8s-operator-rfc  = { template = "k8s_operator_rfc.md",   default_profile = "architect" }
+
+# ─────────────────────────────────────────────────────────────────────────────
+# TOOLS: Safe allowlist for local automation (optional)
+# ─────────────────────────────────────────────────────────────────────────────
+
+[tools]
+enable = true
+available = [
+  "shell.exec.safe",
+  "git.status",
+  "git.diff",
+  "go.test.json",
+  "golangci.run.json",
+  "goreleaser.dryrun.json"
+]
+
+# Allowed directories for file operations
+allowed_directories = [
+  "/home/verlyn13/Projects/verlyn13/cf-go",
+  "/home/verlyn13/Projects/verlyn13/cf-go/cmd",
+  "/home/verlyn13/Projects/verlyn13/cf-go/internal",
+  "/home/verlyn13/Projects/verlyn13/cf-go/pkg",
+  "/home/verlyn13/Projects/verlyn13/cf-go/test",
+  "/home/verlyn13/Projects/verlyn13/cf-go/docs",
+  "/home/verlyn13/Projects/verlyn13/cf-go/scripts",
+  "/home/verlyn13/Projects/verlyn13/cf-go/.github",
+  "/home/verlyn13/Projects/verlyn13/cf-go/.codex"
+]
+
+[tool_defaults.shell.exec.safe]
+# Whitelist: safe local build/test tooling; no network writes/destructive ops
+allow = [
+  "echo","cat","ls","rg","fd","awk","sed","xargs","jq","yq",
+  "go","golangci-lint","goreleaser","cue","make","just",
+  "git","mdbook","pandoc"
+]
+deny = ["curl","wget","ssh","scp","rm","dd","mkfs","mount","docker","podman","kubectl"]
+
+# JSON emitters for CI parsing (wrappers in your tool layer)
+[tool_defaults.go.test.json]
+command = "go"
+args    = ["test","./...","-coverprofile=coverage.out","-covermode=atomic","-json"]
+
+[tool_defaults.golangci.run.json]
+command = "golangci-lint"
+args    = ["run","--out-format","json"]
+
+[tool_defaults.goreleaser.dryrun.json]
+command = "goreleaser"
+args    = ["release","--skip=publish","--clean","--snapshot","--debug"]
+
+# ─────────────────────────────────────────────────────────────────────────────
+# REDACTION for logs/artifacts (project-specific secrets)
+# ─────────────────────────────────────────────────────────────────────────────
+[redaction]
+patterns = [
+  "(?i)CF_API_TOKEN\\s*[:=]\\s*['\"]?[a-z0-9_\\-]{20,}['\"]?",
+  "(?i)CLOUDFLARE_API_TOKEN\\s*[:=]\\s*['\"]?[a-z0-9_\\-]{20,}['\"]?",
+  "(?i)CLOUDFLARE_ACCOUNT_ID\\s*[:=]\\s*['\"]?[a-f0-9]{32}['\"]?",
+  "(?i)OPENAI_API_KEY\\s*[:=]\\s*['\"]?sk-[a-z0-9_\\-]{16,}['\"]?"
+]
+replacement = "«redacted»"
