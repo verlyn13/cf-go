@@ -2,8 +2,6 @@ name: Labels Bootstrap
 
 on:
   workflow_dispatch: {}
-  push:
-    branches: [ main ]
 
 permissions:
   issues: write
