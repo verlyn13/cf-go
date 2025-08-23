@@ -17,9 +17,11 @@ jobs:
         run: |
           go version
           go env GOMODCACHE GOCACHE
+      - name: Download modules
+        run: go mod download
       - name: Build cf-go
         run: |
-          go build -ldflags "-X main.version=${{ github.sha }}" -o cf cmd/cf/main.go
+          go build -ldflags "-X main.version=${{ github.sha }}" -o cf ./cmd/cf
       - name: Vet
         run: |
           go vet ./...
