@@ -11,12 +11,12 @@ A fast, context-aware Cloudflare CLI written in Go. Integrates with gopass for s
 - Primary binary: `cf-go` (installed via `make install`)
 - Optional compatibility name: `cf` (use `make replace` to replace any existing bash wrapper; the old one is backed up as `cf.bash`)
 
-Docs may show `cf` in examples. If you have not replaced the bash version, run the same commands with `cf-go` instead. Quick check:
+Docs use `cf-go` in examples. If you have replaced the bash version, you may also use `cf` as a drop-in. Quick check:
 
 ```bash
 cf-go --version         # always the Go CLI
-cf --version            # only the Go CLI if you ran 'make replace'
 ```
+If you ran `make replace`, the `cf` command will now invoke the Go CLI as well.
 
 ## Features
 
@@ -53,7 +53,8 @@ This backs up the bash version to `cf.bash` before replacing it.
 
 ```bash
 make build
-./cf --help
+make install
+cf-go --help
 ```
 
 ## Usage
@@ -62,118 +63,114 @@ make build
 
 ```bash
 # List all DNS records
-cf dns list
+cf-go dns list
 
 # Add a new A record
-cf dns add A subdomain 1.2.3.4
+cf-go dns add A subdomain 1.2.3.4
 
 # Add a CNAME record
-cf dns add CNAME www example.com
+cf-go dns add CNAME www example.com
 
 # Update an existing record
-cf dns update subdomain 2.3.4.5
+cf-go dns update subdomain 2.3.4.5
 
 # Delete a record
-cf dns delete subdomain
+cf-go dns delete subdomain
 ```
 
 ### Zone Information
 
 ```bash
 # Show zone details
-cf zone
+cf-go zone
 
 # Show nameservers
-cf ns
+cf-go ns
 ```
 
 ### Project Management
 
 ```bash
 # Show current project context
-cf project info
+cf-go project info
 
 # Initialize project configuration
-cf project init [name]
+cf-go project init [name]
 ```
 
 ### Token Management
 
 ```bash
 # List all tokens (via cf-tokens)
-cf tokens list
+cf-go tokens list
 
 # Create a new token (via cf-tokens)
-cf tokens create terraform main <project>
+cf-go tokens create terraform main <project>
 
 # Test a token
-cf tokens test cloudflare/tokens/projects/<project>/terraform
+cf-go tokens test cloudflare/tokens/projects/<project>/terraform
 
 # Rotate a token by path
-cf tokens rotate cloudflare/tokens/projects/<project>/terraform
+cf-go tokens rotate cloudflare/tokens/projects/<project>/terraform
 
 # Rotate a Terraform project token and print TFC checklist
-cf tokens rotate terraform <project>
+cf-go tokens rotate terraform <project>
 
 # Bootstrap a Terraform token using Global API Key (creates via API and stores in gopass)
-cf tokens bootstrap terraform <project>
+cf-go tokens bootstrap terraform <project>
 
 ### Sync gopass with Cloudflare
 
 ```bash
 # Preview account/zone entries to be written
-cf sync gopass --zone example.com --verify
+cf-go sync gopass --zone example.com --verify
 
 # Write entries to gopass
-cf sync gopass --zone example.com --apply --email you@example.com
+cf-go sync gopass --zone example.com --apply --email you@example.com
 ```
 
 ### Terraform Helper
 
 ```bash
 # Print required scopes/resources and TFC checklist for a project
-cf tokens terraform cloudflare-management
+cf-go tokens terraform cloudflare-management
+```
 
 ### Bootstrap Terraform Token
 
 ```bash
 # Create a Terraform token using your Global API Key and store it in gopass
-cf tokens bootstrap terraform cloudflare-management
-
-# Or use the installed binary name if you ran `make install`
 cf-go tokens bootstrap terraform cloudflare-management
-```
-```
 ```
 
 ### Direct API Calls
 
 ```bash
 # GET request
-cf api GET zones
+cf-go api GET zones
 
 # POST request with data
-cf api POST zones/ZONE_ID/dns_records --data '{"type":"A","name":"test","content":"1.2.3.4"}'
+cf-go api POST zones/ZONE_ID/dns_records --data '{"type":"A","name":"test","content":"1.2.3.4"}'
 ```
 
 ### Workers
 
 ```bash
 # List all workers
-cf workers list
+cf-go workers list
 
 # Deploy worker (requires wrangler.toml)
-cf workers deploy
+cf-go workers deploy
 ```
 
 ### Quick Commands
 
 ```bash
 # Show current public IP
-cf ip
+cf-go ip
 
 # Show nameservers
-cf ns
+cf-go ns
 ```
 
 ## Configuration
@@ -247,6 +244,7 @@ cf-go/
 │   └── ui/          # UI components
 ├── Makefile         # Build automation
 └── go.mod           # Go dependencies
+```
 
 ## Automation Contracts (for agents)
 
@@ -280,7 +278,13 @@ It includes:
 - `.cloudflare.example` to configure `PROJECT_NAME` and `ZONE`
 - A Makefile with `preflight`, `zone`, `ns`, and `dns` helpers
 - A README explaining gopass paths and `cf-go` usage
-```
+
+### Using in Other Projects
+
+1. Install CLI: `make install` (binary at `~/bin/cf-go`).
+2. Copy `templates/cloudflare-project/` into your repo and adapt `.cloudflare` and Makefile.
+3. Store tokens in gopass per docs and set required env vars.
+4. Run `cf-go project init`, validate with `cf-go zone` and `cf-go ns`.
 
 ### Building
 
