@@ -17,11 +17,27 @@ jobs:
         run: |
           go version
           go env GOMODCACHE GOCACHE
+      - name: Verify repo layout
+        run: |
+          pwd
+          ls -la
+          ls -la cmd || true
+          ls -la cmd/cf || true
+          git status --porcelain
+          git ls-tree -r --name-only HEAD | sed -n '1,50p'
       - name: Download modules
         run: go mod download
       - name: Build cf-go
         run: |
-          go build -ldflags "-X main.version=${{ github.sha }}" -o cf ./cmd/cf
+          if [ -d cmd/cf ]; then
+            go build -ldflags "-X main.version=${{ github.sha }}" -o cf ./cmd/cf;
+          else
+            echo "cmd/cf not found; tree preview:" >&2
+            find . -maxdepth 3 -type d -print | sed -n '1,120p'
+            echo "main.go candidates:" >&2
+            find . -maxdepth 4 -type f -name main.go -print | sed -n '1,120p'
+            exit 1
+          fi
       - name: Vet
         run: |
           go vet ./...

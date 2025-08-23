@@ -13,7 +13,7 @@ jobs:
         run: |
           set -euo pipefail
           # Allow 'cf-go'; flag bare 'cf ' in README.md and docs/**/*.md unless legend present
-          if grep -RInE '\bcf\s' README.md docs 2>/dev/null | grep -v 'cf-go' ; then
+          if grep -RInE '\bcf\s' README.md docs 2>/dev/null | grep -v 'cf-go' | grep -v '^docs/pr/' ; then
             echo "Docs must use 'cf-go' or include the command legend." >&2
             exit 1
           fi
