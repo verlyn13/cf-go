@@ -108,6 +108,32 @@ temperature       = 0.25
 approval          = "on-request"
 max_output_tokens = 2048
 
+# Agent: default for local automation, permissive
+[profiles.agent]
+model             = "gpt-5"
+temperature       = 0.3
+json_mode         = "auto"
+approval          = "on-request"
+stream            = true
+timeout_seconds   = 180
+max_output_tokens = 4096
+
+# Maintainer: repo-wide refactors and policy work
+[profiles.maintainer]
+model             = "gpt-5"
+temperature       = 0.25
+approval          = "on-request"
+timeout_seconds   = 240
+max_output_tokens = 8192
+
+# Release: long-running release and packaging tasks
+[profiles.release]
+model             = "gpt-5"
+temperature       = 0.2
+approval          = "on-request"
+timeout_seconds   = 300
+max_output_tokens = 8192
+
 # ─────────────────────────────────────────────────────────────────────────────
 # COMMAND SHORTCUTS → templates under ./.codex/templates
 # Each command sets a sensible default profile per role/task.
@@ -144,6 +170,11 @@ ux-cli            = { template = "ux_cli.md",             default_profile = "arc
 tf-integration    = { template = "tf_integration.md",     default_profile = "architect" }
 k8s-operator-rfc  = { template = "k8s_operator_rfc.md",   default_profile = "architect" }
 
+# cf-go local automation
+preflight         = { template = "preflight.md",          default_profile = "agent" }
+token-audit       = { template = "token_audit.md",        default_profile = "security" }
+docs-fix          = { template = "docs_fix.md",           default_profile = "writer" }
+
 # ─────────────────────────────────────────────────────────────────────────────
 # TOOLS: Safe allowlist for local automation (optional)
 # ─────────────────────────────────────────────────────────────────────────────
@@ -152,11 +183,18 @@ k8s-operator-rfc  = { template = "k8s_operator_rfc.md",   default_profile = "arc
 enable = true
 available = [
   "shell.exec.safe",
+  "shell.exec",
+  "shell.exec.unsafe",
   "git.status",
   "git.diff",
+  "git.commit",
+  "git.tag",
   "go.test.json",
   "golangci.run.json",
-  "goreleaser.dryrun.json"
+  "go.build.json",
+  "goreleaser.dryrun.json",
+  "goreleaser.release.json",
+  "wrangler.run.json"
 ]
 
 # Allowed directories for file operations
@@ -169,22 +207,54 @@ allowed_directories = [
   "/home/verlyn13/Projects/verlyn13/cf-go/docs",
   "/home/verlyn13/Projects/verlyn13/cf-go/scripts",
   "/home/verlyn13/Projects/verlyn13/cf-go/.github",
-  "/home/verlyn13/Projects/verlyn13/cf-go/.codex"
+  "/home/verlyn13/Projects/verlyn13/cf-go/.codex",
+  "/tmp"
 ]
 
 [tool_defaults.shell.exec.safe]
 # Whitelist: safe local build/test tooling; no network writes/destructive ops
 allow = [
   "echo","cat","ls","rg","fd","awk","sed","xargs","jq","yq",
+  "tar","gzip","unzip","sha256sum","base64",
   "go","golangci-lint","goreleaser","cue","make","just",
-  "git","mdbook","pandoc"
+  "git","mdbook","pandoc",
+  "terraform","wrangler","node","npm","pnpm"
 ]
 deny = ["curl","wget","ssh","scp","rm","dd","mkfs","mount","docker","podman","kubectl"]
+
+# Permissive exec: allows network tools but still blocks destructive disk ops
+[tool_defaults.shell.exec]
+allow = [
+  "echo","cat","ls","rg","fd","awk","sed","xargs","jq","yq",
+  "tar","gzip","unzip","sha256sum","base64",
+  "go","golangci-lint","goreleaser","cue","make","just",
+  "git","mdbook","pandoc",
+  "terraform","wrangler","node","npm","pnpm",
+  "curl","wget","ssh","scp","kubectl","docker","podman"
+]
+deny = ["dd","mkfs","mount"]
+
+# Unsafe exec: enables file mutations and cleanup during automation
+[tool_defaults.shell.exec.unsafe]
+allow = [
+  "echo","cat","ls","rg","fd","awk","sed","xargs","jq","yq",
+  "tar","gzip","unzip","sha256sum","base64",
+  "go","golangci-lint","goreleaser","cue","make","just",
+  "git","mdbook","pandoc",
+  "terraform","wrangler","node","npm","pnpm",
+  "curl","wget","ssh","scp","kubectl","docker","podman",
+  "rm","mv","cp","chmod","chown"
+]
+deny = ["dd","mkfs","mount"]
 
 # JSON emitters for CI parsing (wrappers in your tool layer)
 [tool_defaults.go.test.json]
 command = "go"
 args    = ["test","./...","-coverprofile=coverage.out","-covermode=atomic","-json"]
+
+[tool_defaults.go.build.json]
+command = "go"
+args    = ["build","./..."]
 
 [tool_defaults.golangci.run.json]
 command = "golangci-lint"
@@ -194,14 +264,27 @@ args    = ["run","--out-format","json"]
 command = "goreleaser"
 args    = ["release","--skip=publish","--clean","--snapshot","--debug"]
 
+[tool_defaults.goreleaser.release.json]
+command = "goreleaser"
+args    = ["release","--clean"]
+
+[tool_defaults.wrangler.run.json]
+command = "wrangler"
+args    = ["deploy"]
+
 # ─────────────────────────────────────────────────────────────────────────────
 # REDACTION for logs/artifacts (project-specific secrets)
 # ─────────────────────────────────────────────────────────────────────────────
 [redaction]
 patterns = [
-  "(?i)CF_API_TOKEN\\s*[:=]\\s*['\"]?[a-z0-9_\\-]{20,}['\"]?",
-  "(?i)CLOUDFLARE_API_TOKEN\\s*[:=]\\s*['\"]?[a-z0-9_\\-]{20,}['\"]?",
-  "(?i)CLOUDFLARE_ACCOUNT_ID\\s*[:=]\\s*['\"]?[a-f0-9]{32}['\"]?",
-  "(?i)OPENAI_API_KEY\\s*[:=]\\s*['\"]?sk-[a-z0-9_\\-]{16,}['\"]?"
+  "(?i)CF_API_TOKEN\\s*[:=]\\s*['\"]?[A-Za-z0-9_\\-]{20,}['\"]?",
+  "(?i)CLOUDFLARE_API_TOKEN\\s*[:=]\\s*['\"]?[A-Za-z0-9_\\-]{20,}['\"]?",
+  "(?i)CLOUDFLARE_API_KEY\\s*[:=]\\s*['\"]?[A-Za-z0-9]{24,}['\"]?",
+  "(?i)CLOUDFLARE_ACCOUNT_ID\\s*[:=]\\s*['\"]?[A-Fa-f0-9]{32}['\"]?",
+  "(?i)GITHUB_TOKEN\\s*[:=]\\s*['\"]?[A-Za-z0-9_\\-]{20,}['\"]?",
+  "(?i)GH_TOKEN\\s*[:=]\\s*['\"]?[A-Za-z0-9_\\-]{20,}['\"]?",
+  "(?i)NPM_TOKEN\\s*[:=]\\s*['\"]?[A-Za-z0-9_\\-]{20,}['\"]?",
+  "(?i)OPENAI_API_KEY\\s*[:=]\\s*['\"]?sk-[A-Za-z0-9_\\-]{16,}['\"]?",
+  "(?i)TFC_?[A-Z_]*TOKEN\\s*[:=]\\s*['\"]?[A-Za-z0-9_\\-]{20,}['\"]?"
 ]
 replacement = "«redacted»"
