@@ -4,7 +4,8 @@
 BINARY_NAME = cf
 INSTALL_PATH = ~/bin
 BUILD_DIR = .
-CMD_PATH = cmd/cf/main.go
+# Build by package path to be robust to working directory
+CMD_PKG = ./cmd/cf
 VERSION = $(shell git describe --tags --always --dirty 2>/dev/null || echo "0.1.0")
 LDFLAGS = -X main.version=$(VERSION)
 
@@ -19,9 +20,10 @@ NC = \033[0m # No Color
 all: build
 
 # Build the binary
+
 build:
 	@echo "$(GREEN)Building $(BINARY_NAME)...$(NC)"
-	@go build -ldflags "$(LDFLAGS)" -o $(BUILD_DIR)/$(BINARY_NAME) $(CMD_PATH)
+	@go build -ldflags "$(LDFLAGS)" -o $(BUILD_DIR)/$(BINARY_NAME) $(CMD_PKG)
 	@echo "$(GREEN)✓ Build complete: $(BUILD_DIR)/$(BINARY_NAME)$(NC)"
 
 # Install to ~/bin

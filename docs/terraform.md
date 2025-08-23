@@ -145,7 +145,7 @@ provider "cloudflare" {
         - uses: actions/checkout@v4
         - name: Install cf-go
           run: |
-            go build -o cf-go cmd/cf/main.go
+            go build -o cf-go ./cmd/cf
         - name: Preflight gopass sync check
           env:
             # Ensure gopass, store access, and any needed envs are available
