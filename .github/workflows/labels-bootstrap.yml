@@ -1,0 +1,60 @@
+name: Labels Bootstrap
+
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [ main ]
+
+permissions:
+  issues: write
+  metadata: read
+  contents: read
+
+jobs:
+  ensure-labels:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Upsert standard labels
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const labels = [
+              { name: 'docs',       color: '0e8a16', description: 'Documentation changes' },
+              { name: 'build',      color: '5319e7', description: 'Build system or dependencies' },
+              { name: 'ci',         color: '1d76db', description: 'Continuous Integration' },
+              { name: 'codex',      color: '0052cc', description: 'Codex CLI configuration/templates' },
+              { name: 'api',        color: 'fbca04', description: 'API layer changes' },
+              { name: 'cli',        color: 'c5def5', description: 'CLI commands and UX' },
+              { name: 'security',   color: 'b60205', description: 'Security-related changes' },
+              { name: 'templates',  color: '5319e7', description: 'Project templates or scaffolding' },
+              { name: 'feat',       color: '0e8a16', description: 'New feature' },
+              { name: 'fix',        color: 'd93f0b', description: 'Bug fix' },
+              { name: 'chore',      color: 'ededed', description: 'Chores / tooling / maintenance' },
+              { name: 'release',    color: '5319e7', description: 'Release automation and notes' }
+            ];
+
+            for (const lbl of labels) {
+              try {
+                // Try update first (idempotent if exists)
+                await github.rest.issues.updateLabel({
+                  owner: context.repo.owner,
+                  repo: context.repo.repo,
+                  name: lbl.name,
+                  new_name: lbl.name,
+                  color: lbl.color,
+                  description: lbl.description,
+                });
+              } catch (e) {
+                if (e.status === 404) {
+                  await github.rest.issues.createLabel({
+                    owner: context.repo.owner,
+                    repo: context.repo.repo,
+                    name: lbl.name,
+                    color: lbl.color,
+                    description: lbl.description,
+                  });
+                } else {
+                  core.warning(`Label ${lbl.name}: ${e.message}`);
+                }
+              }
+            }
