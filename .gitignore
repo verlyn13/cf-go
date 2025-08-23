@@ -20,8 +20,9 @@ vendor/
 go.work
 
 # Build artifacts
-cf
-cf-go
+# Ignore built binaries at repo root only
+/cf
+/cf-go
 dist/
 
 # IDE specific files
