@@ -22,7 +22,7 @@ Repository Hygiene
 
 Verification
 - Build: make build → produces ./cf.
-- Docs guard: no ambiguous "cf " in README or docs.
+ - Docs guard: compliant (all examples use cf-go or include the legend).
 - Make targets: make help shows new commands; wrappers are non-fatal if Codex not installed.
 
 Risk
