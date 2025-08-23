@@ -1,0 +1,33 @@
+name: Preflight
+
+on:
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  preflight:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Go
+        uses: actions/setup-go@v5
+        with:
+          go-version-file: go.mod
+      - name: Go env
+        run: |
+          go version
+          go env GOMODCACHE GOCACHE
+      - name: Build cf-go
+        run: |
+          go build -ldflags "-X main.version=${{ github.sha }}" -o cf cmd/cf/main.go
+      - name: Vet
+        run: |
+          go vet ./...
+      - name: Test (with coverage)
+        run: |
+          go test ./... -covermode=atomic -coverprofile=coverage.out
+      - name: Upload coverage artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: coverage
+          path: coverage.out
