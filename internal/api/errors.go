@@ -1,9 +1,10 @@
 package api
 
 import (
-	"encoding/json"
-	"fmt"
-	"strings"
+    "errors"
+    "encoding/json"
+    "fmt"
+    "strings"
 )
 
 // Common Cloudflare API error codes
@@ -127,7 +128,7 @@ func formatDetailedError(details ErrorDetails) error {
 		sb.WriteString(details.Suggestion)
 	}
 
-	return fmt.Errorf(sb.String())
+    return errors.New(sb.String())
 }
 
 // DiagnoseToken provides detailed token diagnostics
