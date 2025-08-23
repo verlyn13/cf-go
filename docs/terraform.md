@@ -49,7 +49,6 @@ Provider typically reads the token from the environment; no hardcoding required.
 
 - Preferred: `cf-go` (installed via `make install` in the cf-go repo)
 - If you have replaced the old bash `cf` with the Go version (`make replace`), you can run the same commands with `cf`.
-- Docs may use `cf`; substitute `cf-go` if you did not replace `cf`.
 
 ### Bootstrapping the Token via cf-go
 
@@ -57,7 +56,7 @@ You can create the Terraform token using your Global API Key and store it in gop
 
 ```bash
 # From the cf-go repo or installed binary
-cf tokens bootstrap terraform cloudflare-management
+cf-go tokens bootstrap terraform cloudflare-management
 
 # Copy value for TFC workspace secret
 gopass show -o cloudflare/tokens/projects/cloudflare-management/terraform
@@ -146,13 +145,13 @@ provider "cloudflare" {
         - uses: actions/checkout@v4
         - name: Install cf-go
           run: |
-            go build -o cf cmd/cf/main.go
+            go build -o cf-go ./cmd/cf
         - name: Preflight gopass sync check
           env:
             # Ensure gopass, store access, and any needed envs are available
             ZONE: homerenrichment.com
           run: |
-            ./cf sync gopass --zone "$ZONE" --check --verify
+            ./cf-go sync gopass --zone "$ZONE" --check --verify
         - name: Queue TFC Run (on success)
           uses: hashicorp/tfc-workflows-action@v3
           with:
@@ -164,9 +163,9 @@ provider "cloudflare" {
   ```
 
 - Validate the token and list accessible zones:
-  - `cf diag token`
+  - `cf-go diag token`
 - Check current public IP of the agent:
-  - `cf diag connection`
+  - `cf-go diag connection`
 - Common errors:
   - 9109: IP not in token allowlist — update Allowed IPs or remove IP restriction
   - 10000 (Authentication): wrong/missing token or insufficient scopes

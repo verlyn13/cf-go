@@ -4,7 +4,8 @@
 BINARY_NAME = cf
 INSTALL_PATH = ~/bin
 BUILD_DIR = .
-CMD_PATH = cmd/cf/main.go
+# Build by package path to be robust to working directory
+CMD_PKG = ./cmd/cf
 VERSION = $(shell git describe --tags --always --dirty 2>/dev/null || echo "0.1.0")
 LDFLAGS = -X main.version=$(VERSION)
 
@@ -19,9 +20,10 @@ NC = \033[0m # No Color
 all: build
 
 # Build the binary
+
 build:
 	@echo "$(GREEN)Building $(BINARY_NAME)...$(NC)"
-	@go build -ldflags "$(LDFLAGS)" -o $(BUILD_DIR)/$(BINARY_NAME) $(CMD_PATH)
+	@go build -ldflags "$(LDFLAGS)" -o $(BUILD_DIR)/$(BINARY_NAME) $(CMD_PKG)
 	@echo "$(GREEN)✓ Build complete: $(BUILD_DIR)/$(BINARY_NAME)$(NC)"
 
 # Install to ~/bin
@@ -52,7 +54,7 @@ clean:
 # Run tests
 test:
 	@echo "$(GREEN)Running tests...$(NC)"
-	@go test -v ./...
+	@GOCACHE=$(PWD)/.gocache GOTMPDIR=$(PWD)/.gocache/tmp go test -v ./...
 
 # Format code
 fmt:
@@ -69,7 +71,8 @@ lint:
 # Run tests with coverage
 test-coverage:
 	@echo "$(GREEN)Running tests with coverage...$(NC)"
-	@go test ./... -covermode=atomic -coverprofile=coverage.out
+	@mkdir -p $(PWD)/.gocache/tmp
+	@GOCACHE=$(PWD)/.gocache GOTMPDIR=$(PWD)/.gocache/tmp go test ./... -covermode=atomic -coverprofile=coverage.out
 	@go tool cover -html=coverage.out -o coverage.html
 	@echo "$(GREEN)✓ Coverage report: coverage.html$(NC)"
 
@@ -128,5 +131,21 @@ help:
 	@echo "  $(GREEN)threat-model$(NC)  - Generate security threat model"
 	@echo "  $(GREEN)docs-outline$(NC)  - Create documentation outline"
 	@echo "  $(GREEN)release-notes$(NC) - Generate release notes from commits"
+	@echo "  $(GREEN)preflight$(NC)     - Run cf-go preflight report"
+	@echo "  $(GREEN)token-audit$(NC)   - Audit CF token needs and gaps"
+	@echo "  $(GREEN)docs-fix$(NC)      - Propose minimal docs patch for guard"
 	@echo ""
 	@echo "  $(GREEN)help$(NC)          - Show this help message"
+
+# Convenience wrappers for Codex commands
+preflight:
+	@echo "$(GREEN)Running preflight...$(NC)"
+	@codex run preflight --profile agent || true
+
+token-audit:
+	@echo "$(GREEN)Auditing tokens...$(NC)"
+	@codex run token-audit --profile security || true
+
+docs-fix:
+	@echo "$(GREEN)Checking docs guard compliance...$(NC)"
+	@codex run docs-fix --profile writer || true

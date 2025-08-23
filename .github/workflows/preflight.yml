@@ -1,0 +1,51 @@
+name: Preflight
+
+on:
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  preflight:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Go
+        uses: actions/setup-go@v5
+        with:
+          go-version-file: go.mod
+      - name: Go env
+        run: |
+          go version
+          go env GOMODCACHE GOCACHE
+      - name: Verify repo layout
+        run: |
+          pwd
+          ls -la
+          ls -la cmd || true
+          ls -la cmd/cf || true
+          git status --porcelain
+          git ls-tree -r --name-only HEAD | sed -n '1,50p'
+      - name: Download modules
+        run: go mod download
+      - name: Build cf-go
+        run: |
+          if [ -d cmd/cf ]; then
+            go build -ldflags "-X main.version=${{ github.sha }}" -o cf ./cmd/cf;
+          else
+            echo "cmd/cf not found; tree preview:" >&2
+            find . -maxdepth 3 -type d -print | sed -n '1,120p'
+            echo "main.go candidates:" >&2
+            find . -maxdepth 4 -type f -name main.go -print | sed -n '1,120p'
+            exit 1
+          fi
+      - name: Vet
+        run: |
+          go vet ./...
+      - name: Test (with coverage)
+        run: |
+          go test ./... -covermode=atomic -coverprofile=coverage.out
+      - name: Upload coverage artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: coverage
+          path: coverage.out
