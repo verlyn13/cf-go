@@ -1,0 +1,17 @@
+# CODEOWNERS
+# These owners will be the default owners for everything in the repository.
+# Order matters: the last matching pattern takes the most precedence.
+
+# Global ownership
+* @verlyn13
+
+# Areas (extend with teams/users as they grow)
+docs/**           @verlyn13
+AGENTS.md         @verlyn13
+codex.toml        @verlyn13
+.codex/**         @verlyn13
+.github/**        @verlyn13
+Makefile          @verlyn13
+cmd/**            @verlyn13
+internal/**       @verlyn13
+templates/**      @verlyn13

@@ -1,0 +1,28 @@
+docs:
+  - 'README.md'
+  - 'AGENTS.md'
+  - 'docs/**'
+  - 'templates/**/README.md'
+
+build:
+  - 'Makefile'
+
+ci:
+  - '.github/workflows/**'
+
+codex:
+  - 'codex.toml'
+  - '.codex/**'
+
+api:
+  - 'internal/api/**'
+
+cli:
+  - 'cmd/**'
+
+security:
+  - 'internal/tokens/**'
+  - 'docs/terraform.md'
+
+templates:
+  - 'templates/**'
